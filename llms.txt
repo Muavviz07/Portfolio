@@ -1,0 +1,50 @@
+# Md Muavviz
+
+> Full-Stack Software Engineer specializing in React/Next.js, Flutter, and Python backends. MCA graduate from SRM Institute of Science and Technology.
+
+This document serves as a machine-readable summary of Md Muavviz's portfolio. For the complete, detailed developer biography, project spec descriptions, and full credential details, see [Full LLM Details](https://hellomuavviz.netlify.app/llms-full.txt).
+
+---
+
+## Technical Stack
+- **Languages**: Python, JavaScript, TypeScript, SQL, Dart
+- **Frontend**: React.js, Next.js, Vite, Tailwind CSS, Framer Motion, HTML5, CSS3, shadcn/ui
+- **Mobile**: Flutter, Firebase, Riverpod
+- **Backend & APIs**: FastAPI, Flask, REST APIs, LangChain, API Integration
+- **Databases**: PostgreSQL, MySQL, SQL Alchemy
+- **DevOps & Tools**: Git, GitHub, Docker, VS Code, MinIO
+
+---
+
+## Featured Shipped Products
+1. **Word for Word Quran (WQTC)**
+   - Cross-platform educational app published on Apple App Store & Google Play Store.
+   - Built with Flutter, Dart, Firebase, and Riverpod.
+
+2. **Delonti**
+   - Enterprise RFID & AI tracking platform nearing deployment.
+   - Built with Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, and LangChain (AI).
+
+3. **Pallavi Photography**
+   - Full-stack booking & portfolio booking demo.
+   - Built with Next.js, FastAPI, PostgreSQL, SQLAlchemy, MinIO, and Docker.
+
+4. **Delq Solutions**
+   - High-performance corporate site.
+   - Built with React.js, Framer Motion, Three.js, Tailwind CSS, FastAPI, and PostgreSQL.
+
+---
+
+## Key Credentials
+- **AWS Certified Cloud Practitioner** (AWS Foundation Validation)
+- **AWS re/Start Graduate** (Full-time Cloud/DevOps training)
+- **HackerRank Python Certification** (Python core validation)
+
+---
+
+## Contact & Links
+- **Email**: muhammedmuavviz@gmail.com
+- **LinkedIn**: https://linkedin.com/in/md-muavviz
+- **GitHub**: https://github.com/muavviz07
+- **HackerRank**: https://www.hackerrank.com/profile/mdmuavviz
+- **Play Store App**: https://play.google.com/store/apps/details?id=com.delqsolutions.wqtc_app

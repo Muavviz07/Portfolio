@@ -1,0 +1,126 @@
+# Md Muavviz - Full Developer Profile (Deep-Dive)
+
+This file contains the complete machine-readable profile of Md Muavviz, including full biography, project technical breakdowns, education details, certifications, and contact directories.
+
+---
+
+## 1. Professional Biography
+
+Md Muavviz is a Full-Stack Software Engineer who designs, develops, and deploys high-performance web and mobile applications. An MCA graduate from SRM Institute of Science and Technology (graduating with a CGPA of 9.2), Muavviz bridges the gap between clean frontend user interfaces, robust cross-platform mobile apps, and scalable server-side systems.
+
+His development philosophy is focused on shipping production-ready systems quickly, maintaining standards-compliant code, and establishing solid software architectures. He has successfully navigated the app store guidelines, publishing production mobile applications on both the Apple App Store and Google Play Store.
+
+---
+
+## 2. Technical Stack & Skills
+
+### Programming Languages
+- **Python**: Core scripting, backend services, object-relational mapping, data structure implementations.
+- **JavaScript & TypeScript**: Frontend UI building, type safety, state management, asynchronous systems.
+- **Dart**: Core mobile application logic, cross-platform UI construction.
+- **SQL**: Database design, query writing, relation mapping, indexing.
+
+### Frontend Technologies
+- **React.js & Next.js**: Single page apps, server-side rendering (SSR), search engine friendly setups.
+- **Vite & Tailwind CSS**: Quick scaffolding, utility-first rapid styling, customized design system tokens.
+- **Framer Motion & Three.js**: Subtle animations, 3D elements, hardware-accelerated transitions.
+- **shadcn/ui & HTML5/CSS3**: Accessible UI component implementation.
+
+### Mobile & Cloud Integration
+- **Flutter**: Cross-platform application framework.
+- **Firebase**: Authentication, Cloud Firestore, Realtime Database, Cloud Messaging.
+- **Riverpod**: Safe, declarative compile-time state management.
+
+### Backend, APIs & Orchestration
+- **FastAPI & Flask**: High-performance RESTful APIs, routing, middleware integration.
+- **LangChain**: LLM orchestration, semantic search pipelines, AI analytics parsing.
+- **REST APIs & Authentication**: OAuth integrations, JSON Web Token (JWT) handling, cookie-based session tracking.
+
+### Databases & Storage
+- **PostgreSQL & MySQL**: Relational databases, connection pooling, transactional reliability.
+- **SQLAlchemy**: Python ORM database interaction mappings.
+- **MinIO**: S3-compliant containerized object storage.
+
+### DevOps & Development Tools
+- **Docker**: Containerization, service isolation, consistent build and runtime environments.
+- **Git & GitHub**: Version control, pull request management, repository operations.
+- **VS Code**: Core IDE development environment.
+
+---
+
+## 3. Shipped Products & Projects
+
+### Word for Word Quran (WQTC)
+- **Classification**: Published Mobile Application
+- **Platform**: iOS & Android (Google Play Store & Apple App Store)
+- **Role**: Lead Mobile App Developer
+- **Stack**: Flutter, Dart, Firebase, Riverpod, REST APIs
+- **Description**: Developed a cross-platform educational application published on major stores. Integrated multi-tier authentication, interactive learning modules, prayer timing computations, Firebase databases, and external REST API hooks. Managed state with Riverpod and designed responsive, adaptive screen layouts.
+- **Links**:
+  - Google Play: https://play.google.com/store/apps/details?id=com.delqsolutions.wqtc_app
+
+### Delonti
+- **Classification**: Enterprise Asset Management & AI Analytics Platform
+- **Deployment Status**: Nearing Production
+- **Role**: Full-Stack Engineer
+- **Stack**: Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, LangChain (AI), REST APIs
+- **Description**: Enterprise RFID and AI platform designed for automated asset tracking, logging, and metrics processing. Built with Next.js for server-side optimization, React for interactive client components, and LangChain for processing AI-driven analytics.
+- **Link**: https://delqsolutions.com/
+
+### Pallavi Photography
+- **Classification**: Full-Stack Booking & Portfolio Platform
+- **Deployment Status**: Internal Demo
+- **Role**: Full-Stack Developer
+- **Stack**: Next.js, React, TypeScript, FastAPI, PostgreSQL, SQLAlchemy ORM, MinIO, Docker, Tailwind CSS
+- **Description**: Booking and image portfolio platform. Scaled with a FastAPI backend mapping data to PostgreSQL via SQLAlchemy. Utilizes containerized MinIO for high-performance S3 storage of photography assets, packaged in a Docker environment.
+- **Link**: https://pallaviphotography.com/
+
+### Delq Solutions
+- **Classification**: High-Performance Corporate Portal
+- **Role**: Full-Stack Developer
+- **Stack**: React.js, Framer Motion, Three.js, Tailwind CSS, FastAPI, PostgreSQL
+- **Description**: Corporate portal utilizing React.js frontend integrated with Framer Motion and Three.js for interactive 3D visualizations, connected to a FastAPI backend.
+- **Link**: https://delqsolutions.com/
+
+---
+
+## 4. Education
+
+- **Master of Computer Applications (MCA)**
+  - **Institution**: SRM Institute of Science and Technology (SRM IST)
+  - **Performance**: CGPA 9.2 / 10.0
+  - **Context**: Specialized in advanced computer applications, software engineering principles, algorithms, and database design.
+
+---
+
+## 5. Certifications & Awards
+
+- **AWS Certified Cloud Practitioner**
+  - **Issuer**: Amazon Web Services (AWS)
+  - **Scope**: Foundation validation of cloud architecture, security, billing, and core AWS compute/storage services.
+  - **Credential URL**: https://www.credly.com/badges/1a21dc37-c001-4dbe-a501-c71b6282b010/public_url
+
+- **AWS re/Start Graduate**
+  - **Issuer**: Amazon Web Services (AWS) Program
+  - **Scope**: Full-time classroom curriculum training program verifying practical AWS Cloud, Linux, scripting, networking, and security concepts.
+  - **Credential URL**: https://www.credly.com/badges/1bc11b40-2a55-4daf-b45c-5a226defe458/public_url
+
+- **Python Certification**
+  - **Issuer**: HackerRank
+  - **Scope**: Certified validation of Python programming concepts, algorithms, object-oriented paradigms, and data structures.
+  - **Credential URL**: https://www.hackerrank.com/profile/mdmuavviz
+
+---
+
+## 6. Personal Context & Languages
+- **Preferred Work**: Full-Time Software Engineering roles, Full-Stack development contracts, and mobile app deployment projects.
+- **Languages Spoken**: Multilingual capability supporting English (Professional/Full Working), Tamil, Hindi, Malayalam.
+- **Relocation**: Available for local and remote opportunities.
+
+---
+
+## 7. Contact Directory
+- **Email**: muhammedmuavviz@gmail.com
+- **LinkedIn**: https://linkedin.com/in/md-muavviz (rel="me")
+- **GitHub**: https://github.com/muavviz07 (rel="me")
+- **HackerRank**: https://www.hackerrank.com/profile/mdmuavviz (rel="me")

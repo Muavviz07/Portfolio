@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://hellomuavviz.netlify.app/</loc>
+    <lastmod>2026-07-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://hellomuavviz.netlify.app/Muavviz-Formal-suit.png</image:loc>
+      <image:title>Md Muavviz - Full-Stack Software Engineer Headshot</image:title>
+      <image:caption>Md Muavviz, a full-stack engineer and MCA graduate from SRM Institute of Science and Technology.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hellomuavviz.netlify.app/wqtc.png</image:loc>
+      <image:title>Word for Word Quran (WQTC) Mobile Application Screenshot</image:title>
+      <image:caption>WQTC Mobile App screenshot showing educational modules published on the Apple App Store and Google Play Store.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hellomuavviz.netlify.app/delonti.png</image:loc>
+      <image:title>Delonti RFID and AI Asset Management Platform Screenshot</image:title>
+      <image:caption>Delonti asset tracking platform dashboard screenshot showing Next.js and LangChain AI integration.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hellomuavviz.netlify.app/pallavi-photography.png</image:loc>
+      <image:title>Pallavi Photography Booking Platform Screenshot</image:title>
+      <image:caption>Pallavi Photography booking website interface with FastAPI, Docker, and PostgreSQL integration.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hellomuavviz.netlify.app/Delq.png</image:loc>
+      <image:title>Delq Solutions Corporate Website Screenshot</image:title>
+      <image:caption>Delq Solutions corporate landing page with Three.js graphics and FastAPI backend.</image:caption>
+    </image:image>
   </url>
 </urlset>
