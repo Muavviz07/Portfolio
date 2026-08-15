@@ -25,8 +25,8 @@
     <meta name="publisher" content="Md Muavviz" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://hellomuavviz.netlify.app/" />
-    <meta name="theme-color" content="#050505" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#2d5a5a" />
+    <meta name="color-scheme" content="light" />
     <meta name="application-name" content="Md Muavviz Portfolio" />
     <meta name="referrer" content="no-referrer-when-downgrade" />
     <meta name="format-detection" content="telephone=no, address=no, email=no" />
@@ -55,7 +55,7 @@
     <link rel="apple-touch-icon" href="favicon.webp" />
 
     <!-- Microsoft Metadata -->
-    <meta name="msapplication-TileColor" content="#050505" />
+    <meta name="msapplication-TileColor" content="#2d5a5a" />
     <meta name="msapplication-TileImage" content="favicon.webp" />
 
     <!-- Web App & Favicon Links -->
@@ -75,7 +75,8 @@
 
     <style>
         body {
-            background-color: #050505;
+            background-color: #F5F8F7;
+            color: #3a4a4a;
             overflow-x: hidden;
         }
 
@@ -84,7 +85,7 @@
             position: fixed;
             inset: 0;
             z-index: 100;
-            background-color: #050505;
+            background-color: #F5F8F7;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -99,7 +100,7 @@
         .curved-sheet {
             border-radius: 0 0 2.5rem 2.5rem;
             position: relative;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 25px 50px -12px rgba(45, 90, 90, 0.08);
             margin-bottom: -4rem;
             padding-bottom: 6rem;
         }
@@ -112,17 +113,17 @@
 
         .sheet-hero {
             z-index: 40;
-            background-color: #F3F1EB;
+            background: linear-gradient(135deg, #F5F8F7 0%, #FBF8F8 100%);
         }
 
         .sheet-about {
             z-index: 30;
-            background-color: #ffffff;
+            background: linear-gradient(180deg, #F5F8F7 0%, #ffffff 100%);
         }
 
         .sheet-skills {
             z-index: 20;
-            background-color: #EFECE6;
+            background: linear-gradient(180deg, #F5F8F7 0%, #FBF8F8 100%);
         }
 
         .sheet-work {
@@ -132,24 +133,26 @@
 
         .sheet-certs {
             z-index: 5;
-            background-color: #EFECE6;
+            background: linear-gradient(180deg, #FBF8F8 0%, #F5F8F7 100%);
         }
 
         /* Glassmorphism Capsules */
         .glass-capsule {
-            background: rgba(255, 255, 255, 0.4);
+            background: rgba(255, 255, 255, 0.7);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.8);
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+            border: 1px solid rgba(212, 181, 192, 0.4);
+            box-shadow: 0 8px 32px 0 rgba(45, 90, 90, 0.08);
             transition: all 0.3s ease;
+            color: #3a4a4a;
         }
 
         .glass-capsule:hover {
             transform: scale(1.05) translateY(-5px);
-            background: rgba(255, 255, 255, 0.6);
-            border-color: #2DCD7A;
-            color: #2DCD7A;
+            background: rgba(255, 255, 255, 0.95);
+            border-color: #d4b5c0;
+            color: #2d5a5a;
+            box-shadow: 0 12px 30px 0 rgba(212, 181, 192, 0.2);
         }
 
         /* Reveal Animation */
@@ -189,25 +192,27 @@
             transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
             position: relative;
             overflow: hidden;
-            border: 1px solid rgba(0, 0, 0, 0.03);
+            border: 2px solid rgba(45, 90, 90, 0.1);
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(45, 90, 90, 0.06);
         }
 
         .mosaic-card:hover {
             transform: translateY(-8px) scale(1.01);
-            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 16px 36px -5px rgba(212, 181, 192, 0.2);
         }
 
         /* Tech Pills */
         .tech-pill-md {
             display: inline-flex;
             align-items: center;
-            background-color: white;
+            background-color: #F5F8F7;
             border-radius: 0.75rem;
-            font-weight: 700;
-            color: #334155;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            font-weight: 600;
+            color: #2d5a5a;
+            box-shadow: 0 2px 4px rgba(45, 90, 90, 0.05);
             transition: all 0.2s;
-            border: 1px solid rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(45, 90, 90, 0.12);
             padding: 0.35rem 0.75rem;
             font-size: 0.75rem;
         }
@@ -221,8 +226,9 @@
 
         .tech-pill-md:hover {
             transform: translateY(-2px);
-            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
-            color: #2DCD7A;
+            background-color: #2d5a5a;
+            color: #ffffff;
+            box-shadow: 0 6px 14px rgba(45, 90, 90, 0.2);
         }
 
         .col-span-12 {
@@ -249,13 +255,13 @@
             margin-bottom: 4rem;
             transform-origin: center top;
             transition: transform 0.5s ease, box-shadow 0.5s ease, z-index 0s;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            box-shadow: 0 10px 40px rgba(45, 90, 90, 0.08);
             cursor: pointer;
         }
 
         .sticky-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 30px 60px -12px rgba(45, 90, 90, 0.18);
             z-index: 60 !important;
         }
 
@@ -307,7 +313,7 @@
         }
 
         .footer-text-hover {
-            background: linear-gradient(to right, #fff 50%, #2DCD7A 50%);
+            background: linear-gradient(to right, #2d5a5a 50%, #1d3a3a 50%);
             background-size: 200% 100%;
             background-position: left bottom;
             -webkit-background-clip: text;
@@ -318,7 +324,7 @@
 
         .footer-link:hover .footer-text-hover {
             background-position: right bottom;
-            color: #2DCD7A;
+            color: #1d3a3a;
         }
     </style>
 
@@ -623,15 +629,15 @@
 
     <div id="loader">
         <div class="flex flex-col items-center">
-            <div class="text-5xl md:text-7xl font-serif font-bold text-white flex items-end tracking-tighter mb-4">
+            <div class="text-5xl md:text-7xl font-serif font-bold text-[#2d5a5a] flex items-end tracking-tighter mb-4">
                 Muavviz<span
-                    class="text-accent-green text-6xl md:text-8xl inline-block animate-bounce-heavy ml-1">.</span>
+                    class="text-[#d4b5c0] text-6xl md:text-8xl inline-block animate-bounce-heavy ml-1">.</span>
             </div>
 
-            <div class="w-32 h-1 bg-gray-800 rounded-full overflow-hidden mt-2">
-                <div class="h-full bg-accent-green animate-progress"></div>
+            <div class="w-32 h-1 bg-[#d4b5c0]/30 rounded-full overflow-hidden mt-2">
+                <div class="h-full bg-[#2d5a5a] shadow-[0_0_12px_rgba(45,90,90,0.3)] animate-progress"></div>
             </div>
-            <p class="text-gray-500 mt-3 text-xs tracking-[0.3em] uppercase opacity-70">Building..</p>
+            <p class="text-[#8a9a9a] mt-3 text-xs tracking-[0.3em] uppercase opacity-70">Building..</p>
         </div>
     </div>
 
@@ -639,27 +645,27 @@
         <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
 
             <a href="#"
-                class="text-2xl font-serif font-bold tracking-tight relative z-50 group text-charcoal md:text-charcoal md:mix-blend-normal">
-                Muavviz<span class="text-accent-green text-3xl inline-block group-hover:animate-bounce">.</span>
+                class="text-2xl font-serif font-bold tracking-tight relative z-50 group text-[#2d5a5a]">
+                Muavviz<span class="text-[#d4b5c0] text-3xl inline-block group-hover:animate-bounce">.</span>
             </a>
 
             <div
-                class="hidden md:flex items-center gap-1 bg-white/80 backdrop-blur-md p-1.5 rounded-full border border-white/40 shadow-sm">
+                class="hidden md:flex items-center gap-1 bg-white/80 backdrop-blur-md p-1.5 rounded-full border border-[#d4b5c0]/30 shadow-sm">
                 <a href="#about"
-                    class="px-5 py-2 rounded-full text-sm font-semibold hover:bg-cream transition-colors">About</a>
+                    class="px-5 py-2 rounded-full text-sm font-semibold text-[#3a4a4a] hover:bg-[#F5F8F7] hover:text-[#2d5a5a] transition-colors">About</a>
                 <a href="#skills"
-                    class="px-5 py-2 rounded-full text-sm font-semibold hover:bg-cream transition-colors">Toolkit</a>
+                    class="px-5 py-2 rounded-full text-sm font-semibold text-[#3a4a4a] hover:bg-[#F5F8F7] hover:text-[#2d5a5a] transition-colors">Toolkit</a>
                 <a href="#work"
-                    class="px-5 py-2 rounded-full text-sm font-semibold hover:bg-cream transition-colors">Work</a>
+                    class="px-5 py-2 rounded-full text-sm font-semibold text-[#3a4a4a] hover:bg-[#F5F8F7] hover:text-[#2d5a5a] transition-colors">Work</a>
                 <a href="#certifications"
-                    class="px-5 py-2 rounded-full text-sm font-semibold hover:bg-cream transition-colors">Certifications</a>
+                    class="px-5 py-2 rounded-full text-sm font-semibold text-[#3a4a4a] hover:bg-[#F5F8F7] hover:text-[#2d5a5a] transition-colors">Certifications</a>
                 <a href="#contact"
-                    class="px-6 py-2 rounded-full bg-soft-black text-white text-sm font-semibold hover:bg-accent-green hover:shadow-lg hover:shadow-green-200 transition-all">Let's
+                    class="px-6 py-2 rounded-full bg-[#2d5a5a] text-white text-sm font-semibold hover:bg-[#1d3a3a] hover:shadow-lg hover:shadow-[#2d5a5a]/20 transition-all">Let's
                     Talk</a>
             </div>
 
             <a href="#contact"
-                class="md:hidden bg-soft-black text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-accent-green transition-colors shadow-lg z-50 relative">
+                class="md:hidden bg-[#2d5a5a] text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-[#1d3a3a] transition-colors shadow-lg z-50 relative">
                 Let's Talk
             </a>
         </div>
@@ -668,583 +674,682 @@
     <main id="main-content">
 
     <section
-        class="curved-sheet sheet-hero min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        class="curved-sheet sheet-hero min-h-screen flex items-center justify-center relative overflow-hidden pt-28 pb-16">
 
         <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
             <div
-                class="absolute top-[-5%] right-[-10%] w-[250px] md:w-[600px] h-[250px] md:h-[600px] bg-green-200/40 rounded-full blur-[60px] md:blur-[120px] animate-float-1">
+                class="absolute top-[-10%] right-[-5%] w-[300px] md:w-[650px] h-[300px] md:h-[650px] bg-[#d4b5c0]/30 rounded-full blur-[80px] md:blur-[140px] animate-pulse-glow">
             </div>
             <div
-                class="absolute bottom-[-5%] left-[-10%] w-[250px] md:w-[500px] h-[250px] md:h-[500px] bg-blue-200/30 rounded-full blur-[60px] md:blur-[100px] animate-float-3">
+                class="absolute bottom-[-10%] left-[-5%] w-[300px] md:w-[550px] h-[300px] md:h-[550px] bg-[#2d5a5a]/15 rounded-full blur-[80px] md:blur-[120px] animate-float-3">
             </div>
         </div>
 
-        <div class="absolute inset-0 pointer-events-none md:pointer-events-auto">
-            <div
-                class="glass-capsule absolute top-[15%] -left-[5%] md:left-[10%] scale-75 md:scale-100 px-5 py-2 rounded-full flex items-center gap-2 animate-float-1 cursor-default">
-                <i class="fab fa-react text-cyan-400 text-lg"></i>
-                <span class="font-bold text-sm text-gray-700">React.js</span>
-            </div>
-
-            <div
-                class="glass-capsule absolute bottom-[25%] -right-[5%] md:right-[10%] scale-75 md:scale-100 px-6 py-3 rounded-full flex items-center gap-2 animate-float-2 cursor-default">
-                <i class="fab fa-python text-yellow-500 text-xl"></i>
-                <span class="font-bold text-sm text-gray-700">Python</span>
-            </div>
-
-            <div
-                class="glass-capsule absolute top-[18%] -right-[2%] md:right-[20%] scale-75 md:scale-100 px-4 py-2 rounded-full flex items-center gap-2 animate-float-4 cursor-default">
-                <i class="fab fa-android text-blue-500 text-lg"></i>
-                <span class="font-bold text-sm text-gray-700">Flutter</span>
-            </div>
-
-            <div
-                class="glass-capsule absolute bottom-[15%] -left-[2%] md:left-[15%] scale-75 md:scale-100 px-5 py-2 rounded-full flex items-center gap-2 animate-float-3 cursor-default">
-                <i class="fas fa-database text-purple-500 text-lg"></i>
-                <span class="font-bold text-sm text-gray-700">PostgreSQL</span>
-            </div>
-        </div>
-
-        <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
-            <div
-                class="inline-block mb-6 px-4 py-1 rounded-full border border-gray-300 bg-white/50 backdrop-blur-sm reveal-up">
-                <span class="text-xs font-bold tracking-widest uppercase text-gray-700">Available for Full-Time &
-                    Freelance</span>
-                <span class="inline-block w-2 h-2 bg-accent-green rounded-full ml-2 animate-pulse"></span>
-            </div>
-
-            <h1
-                class="text-6xl md:text-8xl lg:text-9xl font-serif font-semibold tracking-tighter leading-[1.0] md:leading-[0.9] text-soft-black mb-8 reveal-up delay-100">
-                Full-Stack <br>
-                <span
-                    class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-cyan-500 to-blue-600 pb-2">
-                    Developer.
-                </span>
-            </h1>
-
-            <p class="text-lg md:text-2xl text-gray-600 font-medium max-w-2xl mx-auto mb-10 reveal-up delay-200 px-2">
-                I ship products. React frontends, Flutter apps, Python backends.
-                Published to App Store and Play Store. Clean code. Production-ready.
-            </p>
-
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-5 reveal-up delay-300">
-                <a href="#work"
-                    class="group relative px-6 py-3 w-64 md:px-8 md:py-4 md:w-auto bg-soft-black text-white rounded-full font-bold overflow-hidden">
-                    <span class="relative z-10 group-hover:text-accent-green transition-colors">Explore Work</span>
+        <div class="max-w-7xl mx-auto px-6 w-full relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Left Asymmetric Hero Content Column -->
+                <div class="lg:col-span-7 text-left">
                     <div
-                        class="absolute inset-0 bg-white transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
-                    </div>
-                </a>
-
-                <a href="Md%20Muavviz%20Resume%20.pdf" download
-                    class="group px-6 py-3 w-64 md:px-8 md:py-4 md:w-auto bg-transparent border border-gray-300 text-soft-black rounded-full font-bold hover:bg-white hover:border-white hover:shadow-lg transition-all flex items-center justify-center gap-2">
-                    Download Resume <i
-                        class="fas fa-download group-hover:translate-y-1 transition-transform duration-300"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="curved-sheet sheet-about py-16 md:py-24 px-6" id="about">
-        <div class="max-w-6xl mx-auto">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-
-                <div class="lg:col-span-5 reveal-up group relative">
-                    <div
-                        class="h-[400px] md:h-[550px] w-full bg-gray-100 rounded-tr-[3rem] rounded-bl-[3rem] rounded-tl-xl rounded-br-xl md:rounded-tr-[6rem] md:rounded-bl-[6rem] md:rounded-tl-2xl md:rounded-br-2xl overflow-hidden relative shadow-2xl transition-all duration-700 md:-rotate-2 group-hover:rotate-0 group-hover:shadow-[0_20px_50px_rgba(45,205,122,0.2)]">
-                        <picture class="block w-full h-full">
-                            <source srcset="Muavviz-Formal-suit.webp" type="image/webp">
-                            <img src="Muavviz-Formal-suit.webp" alt="Photograph of Md Muavviz, a Full-Stack Software Engineer and SRM IST MCA Graduate specializing in web and mobile app development." title="Md Muavviz - Full-Stack Software Engineer" width="600" height="800" fetchpriority="high" decoding="async"
-                                class="w-full h-full object-cover transition-all duration-700 scale-105 group-hover:scale-100">
-                        </picture>
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-soft-black/20 to-transparent mix-blend-multiply">
-                        </div>
+                        class="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full border border-[#d4b5c0] bg-white/80 backdrop-blur-md shadow-sm reveal-up">
+                        <span class="w-2 h-2 rounded-full bg-[#2d5a5a] animate-pulse"></span>
+                        <span class="text-xs font-bold tracking-widest uppercase text-[#3a4a4a]">Available for Full-Time & Freelance</span>
                     </div>
 
-                    <div
-                        class="absolute top-8 -left-2 md:-left-8 bg-white/95 backdrop-blur-xl px-5 py-3 rounded-r-full shadow-lg border-l-4 border-accent-green animate-float-4 z-20">
-                        <div class="flex items-center gap-3">
-                            <div class="text-accent-green text-lg">
-                                <i class="fas fa-code-branch"></i>
-                            </div>
-                            <div>
-                                <p class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">Version</p>
-                                <p class="font-bold text-soft-black text-xs">Muavviz v2.0</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                    <h1
+                        class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-serif font-bold tracking-tight leading-[1.05] text-[#2d5a5a] mb-6 reveal-up delay-100">
+                        Full-Stack <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#2d5a5a] via-[#3a6b6b] to-[#1d3a3a]">
+                            Developer.
+                        </span>
+                    </h1>
 
-                <div class="lg:col-span-7 reveal-up delay-100 pl-0 lg:pl-10 pt-12 md:pt-0">
-                    <p
-                        class="text-sm font-bold tracking-widest uppercase text-accent-green mb-6 flex items-center gap-2">
-                        <span class="w-8 h-[1px] bg-accent-green inline-block"></span>
-                        Full-Stack Engineer
+                    <p class="text-lg md:text-xl text-[#3a4a4a] font-medium leading-relaxed max-w-2xl mb-8 reveal-up delay-200">
+                        I ship products. React frontends, Flutter apps, Python backends.
+                        Published to App Store and Play Store. Clean code. Production-ready.
                     </p>
 
-                    <h2 class="text-3xl md:text-5xl font-serif font-bold text-soft-black mb-8 leading-tight">
-                        Building products <span class="italic text-gray-400 font-light">that ship</span> <br>
-                        across web <span
-                            class="text-transparent bg-clip-text bg-gradient-to-r from-soft-black to-accent-green">&
-                            mobile.</span>
-                    </h2>
+                    <!-- Quick Highlights Pill Badges -->
+                    <div class="flex flex-wrap gap-2.5 mb-10 reveal-up delay-200">
+                        <span class="px-3.5 py-1.5 rounded-lg bg-white/90 border border-[#2d5a5a]/20 text-[#2d5a5a] text-xs font-bold shadow-xs">
+                            <i class="fas fa-check-circle text-[#2d5a5a] mr-1.5"></i> App Store & Play Store
+                        </span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-white/90 border border-[#d4b5c0] text-[#2d5a5a] text-xs font-bold shadow-xs">
+                            <i class="fas fa-graduation-cap text-[#2d5a5a] mr-1.5"></i> CGPA 9.2 (SRM IST)
+                        </span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-white/90 border border-[#2d5a5a]/20 text-[#2d5a5a] text-xs font-bold shadow-xs">
+                            <i class="fas fa-layer-group text-[#2d5a5a] mr-1.5"></i> React • Flutter • Python
+                        </span>
+                    </div>
 
-                    <p class="text-base md:text-lg text-gray-600 leading-relaxed mb-10 border-l-2 border-gray-200 pl-6">
-                        I'm <span class="font-bold text-soft-black">Muavviz</span>, a full-stack developer and an <span class="font-bold text-soft-black">MCA graduate from SRM Institute (CGPA 9.2)</span> who turns coffee and caffeine into production-ready software. I build modern interfaces with <span class="font-bold text-blue-600">React/Next.js</span>, craft mobile apps with <span class="font-bold text-purple-600">Flutter</span>, and engineer backends in <span class="font-bold text-yellow-600">Python</span>. Having successfully <span class="font-bold text-[#2DCD7A]">published apps on both Google Play Store and Apple App Store</span>, I have officially survived the app review guidelines. I build fast, clean, and reliable systems so you can sleep easy.
-                    </p>
-
-                    <div class="grid grid-cols-2 md:grid-cols-2 gap-4 md:gap-8 pt-8 border-t border-gray-100">
-                        <div
-                            class="group cursor-default p-4 rounded-2xl bg-gray-50/50 hover:bg-gray-50 transition-colors border border-gray-100">
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 reveal-up delay-300">
+                        <a href="#work"
+                            class="group relative px-8 py-4 bg-[#2d5a5a] text-white rounded-full font-bold overflow-hidden shadow-lg shadow-[#2d5a5a]/20 border border-[#2d5a5a] text-center">
+                            <span class="relative z-10 group-hover:text-[#2d5a5a] transition-colors">Explore Work <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i></span>
                             <div
-                                class="mb-3 w-8 h-8 md:w-10 md:h-10 rounded-full bg-cream flex items-center justify-center text-soft-black">
-                                <i class="fas fa-graduation-cap text-sm md:text-base"></i>
+                                class="absolute inset-0 bg-white transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
                             </div>
-                            <p class="text-[10px] md:text-sm text-gray-400 font-bold uppercase tracking-wider mb-1">
-                                Education</p>
-                            <p class="text-base md:text-xl font-bold text-soft-black leading-tight">MCA SRM IST</p>
-                            <p class="text-xs md:text-sm text-accent-green font-medium">9.2 CGPA</p>
-                        </div>
+                        </a>
 
-                        <div
-                            class="group cursor-default p-4 rounded-2xl bg-gray-50/50 hover:bg-gray-50 transition-colors border border-gray-100">
-                            <div
-                                class="mb-3 w-8 h-8 md:w-10 md:h-10 rounded-full bg-cream flex items-center justify-center text-soft-black">
-                                <i class="fas fa-rocket text-sm md:text-base"></i>
-                            </div>
-                            <p class="text-[10px] md:text-sm text-gray-400 font-bold uppercase tracking-wider mb-1">
-                                Approach</p>
-                            <p class="text-base md:text-xl font-bold text-soft-black leading-tight">Ship Fast</p>
-                            <p class="text-xs md:text-sm text-gray-500 font-medium">"In Production"</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section class="curved-sheet sheet-skills py-16 md:py-24 px-6" id="skills">
-        <div class="max-w-7xl mx-auto">
-            <div
-                class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 reveal-up pt-12 md:pt-0">
-                <div>
-                    <p class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-2">Technical Stack</p>
-                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-soft-black">Full-Stack Arsenal.</h2>
-                </div>
-            </div>
-
-            <div class="mosaic-grid">
-                <!-- Languages Card -->
-                <div
-                    class="mosaic-card col-span-12 md:col-span-4 bg-[#e0e7ff]/80 hover:bg-white hover:ring-1 hover:ring-indigo-200 group reveal-up">
-                    <div
-                        class="absolute right-0 top-0 w-24 h-24 bg-indigo-200/50 rounded-bl-full opacity-40 group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="relative z-10">
-                        <i class="fas fa-code text-3xl mb-4 text-[#4f46e5]"></i>
-                        <h3 class="text-xl font-bold mb-2 text-slate-800">Languages</h3>
-                        <p class="text-slate-600 text-xs mb-4">Core development languages.</p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tech-pill-md">Python</span>
-                            <span class="tech-pill-md">JavaScript</span>
-                            <span class="tech-pill-md">TypeScript</span>
-                            <span class="tech-pill-md">SQL</span>
-                            <span class="tech-pill-md">Dart</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Frontend Card -->
-                <div
-                    class="mosaic-card col-span-12 md:col-span-8 bg-[#ecfeff]/80 hover:bg-white hover:ring-1 hover:ring-cyan-200 group reveal-up delay-100">
-                    <div
-                        class="absolute right-0 top-0 w-32 h-32 bg-cyan-200/30 rounded-bl-full opacity-40 group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="relative z-10">
-                        <i class="fab fa-react text-3xl mb-4 text-[#0891b2]"></i>
-                        <h3 class="text-xl font-bold mb-2 text-slate-800">Frontend</h3>
-                        <p class="text-slate-600 text-xs mb-4">Modern, responsive, dynamic web user interfaces.</p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tech-pill-md">React.js</span>
-                            <span class="tech-pill-md">Next.js</span>
-                            <span class="tech-pill-md">Vite</span>
-                            <span class="tech-pill-md">Tailwind CSS</span>
-                            <span class="tech-pill-md">HTML5</span>
-                            <span class="tech-pill-md">CSS3</span>
-                            <span class="tech-pill-md">Framer Motion</span>
-                            <span class="tech-pill-md">shadcn/ui</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Mobile Card -->
-                <div
-                    class="mosaic-card col-span-12 md:col-span-6 bg-[#f0f9ff]/80 hover:bg-white hover:ring-1 hover:ring-sky-200 group reveal-up delay-200">
-                    <div
-                        class="absolute right-0 bottom-0 w-24 h-24 bg-sky-200/40 rounded-tl-full opacity-40 group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="relative z-10">
-                        <i class="fas fa-mobile-alt text-3xl mb-4 text-[#0284c7]"></i>
-                        <h3 class="text-xl font-bold mb-2 text-slate-800">Mobile</h3>
-                        <p class="text-slate-600 text-xs mb-4">Cross-platform app development and cloud databases.</p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tech-pill-md">Flutter</span>
-                            <span class="tech-pill-md">Firebase</span>
-                            <span class="tech-pill-md">Riverpod</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Backend Card -->
-                <div
-                    class="mosaic-card col-span-12 md:col-span-6 bg-[#fffbeb]/80 hover:bg-white hover:ring-1 hover:ring-amber-200 group reveal-up delay-200">
-                    <div
-                        class="absolute right-0 bottom-0 w-24 h-24 bg-amber-200/30 rounded-tl-full opacity-40 group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="relative z-10">
-                        <i class="fas fa-server text-3xl mb-4 text-[#d97706]"></i>
-                        <h3 class="text-xl font-bold mb-2 text-slate-800">Backend</h3>
-                        <p class="text-slate-600 text-xs mb-4">Scalable server-side logic, AI tools, and APIs.</p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tech-pill-md">FastAPI</span>
-                            <span class="tech-pill-md">Flask</span>
-                            <span class="tech-pill-md">REST APIs</span>
-                            <span class="tech-pill-md">Authentication</span>
-                            <span class="tech-pill-md">API Integration</span>
-                            <span class="tech-pill-md">LangChain</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Databases Card -->
-                <div
-                    class="mosaic-card col-span-12 md:col-span-4 bg-[#f0fdf4]/80 hover:bg-white hover:ring-1 hover:ring-emerald-200 group reveal-up delay-300">
-                    <div
-                        class="absolute right-0 top-0 w-24 h-24 bg-emerald-200/30 rounded-bl-full opacity-40 group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="relative z-10">
-                        <i class="fas fa-database text-3xl mb-4 text-[#059669]"></i>
-                        <h3 class="text-xl font-bold mb-2 text-slate-800">Databases</h3>
-                        <p class="text-slate-600 text-xs mb-4">Relational data storage solutions.</p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tech-pill-md">PostgreSQL</span>
-                            <span class="tech-pill-md">MySQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Tools Card -->
-                <div
-                    class="mosaic-card col-span-12 md:col-span-8 bg-[#fafaf9]/80 hover:bg-white hover:ring-1 hover:ring-stone-200 group reveal-up delay-300">
-                    <div
-                        class="absolute right-0 top-0 w-32 h-32 bg-stone-200/40 rounded-bl-full opacity-40 group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="relative z-10">
-                        <i class="fas fa-tools text-3xl mb-4 text-[#57534e]"></i>
-                        <h3 class="text-xl font-bold mb-2 text-slate-800">Tools & DevOps</h3>
-                        <p class="text-slate-600 text-xs mb-4">Workflow, virtualization, containers, and tools.</p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tech-pill-md">Git</span>
-                            <span class="tech-pill-md">GitHub</span>
-                            <span class="tech-pill-md">Docker</span>
-                            <span class="tech-pill-md">VS Code</span>
-                            <span class="tech-pill-md">MinIO</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="curved-sheet sheet-work py-16 md:py-24 px-6" id="work">
-        <div class="max-w-5xl mx-auto">
-            <div class="flex justify-between items-end mb-12 md:mb-20 reveal-up pt-12 md:pt-0">
-                <h2 class="text-4xl md:text-6xl font-serif font-bold text-soft-black">Shipped Products.</h2>
-                <span class="hidden md:block text-gray-400 font-medium">Featured work</span>
-            </div>
-
-            <div class="relative">
-
-                <article
-                    class="sticky-card card-1 bg-[#dbeafe] text-[#082f49] rounded-[2.5rem] md:rounded-[3rem] p-8 md:p-12 flex flex-col md:flex-row gap-10 group border border-sky-200">
-                    <div class="w-full md:w-1/2 flex flex-col justify-center relative z-10">
-                        <div class="mb-6">
-                            <span
-                                class="bg-white/60 text-[#0284c7] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">Published
-                                App</span>
-                        </div>
-                        <h3 class="text-3xl md:text-4xl font-serif font-bold mb-4">Word for Word Quran (WQTC)</h3>
-                        <p class="text-[#0c4a6e]/80 text-lg mb-8 leading-relaxed">
-                            Developed a cross-platform educational application published on Google Play Store and Apple
-                            App Store. Implemented authentication, learning modules, prayer features, Firebase
-                            integration and REST API connectivity. Designed responsive interfaces and managed
-                            application state using Riverpod.
-                        </p>
-                        <div
-                            class="flex flex-wrap gap-2 text-sm font-bold text-[#0c4a6e] uppercase tracking-wide opacity-80">
-                            <span>Flutter</span> • <span>Dart</span> • <span>Firebase</span> • <span>Riverpod</span> •
-                            <span>REST APIs</span>
-                        </div>
-                    </div>
-                    <a href="https://play.google.com/store/apps/details?id=com.delqsolutions.wqtc_app&pcampaignid=web_share" target="_blank" rel="noopener noreferrer"
-                        class="w-full md:w-1/2 bg-white rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden shadow-sm border border-sky-100 flex items-center justify-center group/img">
-                        <picture class="block w-full h-full">
-                            <source srcset="wqtc.webp" type="image/webp">
-                            <img src="wqtc.webp" alt="Word for Word Quran (WQTC) mobile application preview highlighting Quran translation and learning features." title="Word for Word Quran (WQTC) Mobile Application Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
-                        </picture>
-                    </a>
-                </article>
-
-                <article
-                    class="sticky-card card-2 bg-[#0B192C] text-[#F1F5F9] rounded-[2.5rem] md:rounded-[3rem] p-8 md:p-12 border border-[#1E293B] flex flex-col md:flex-row gap-10 group shadow-xl">
-                    <div class="w-full md:w-1/2 flex flex-col justify-center relative z-10">
-                        <div class="mb-6 flex flex-wrap gap-3">
-                            <span
-                                class="bg-white/10 text-emerald-400 border border-emerald-500/20 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">RFID
-                                + AI Platform</span>
-                            <span
-                                class="inline-flex items-center gap-1.5 text-xs text-amber-400 font-bold bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/20">
-                                <span class="w-1.5 h-1.5 bg-amber-500 rounded-full animate-pulse"></span> Nearing
-                                Deployment
-                            </span>
-                        </div>
-                        <h3 class="text-3xl md:text-4xl font-serif font-bold mb-4">Delonti</h3>
-                        <p class="text-[#CBD5E1] text-lg mb-8 leading-relaxed">
-                            Enterprise RFID and AI platform for intelligent asset tracking and management. Built with
-                            Next.js for server-side rendering, React for dynamic components, and LangChain for
-                            AI-powered analytics. Features real-time data processing, responsive design with Tailwind
-                            CSS and shadcn/ui components, and smooth animations with Framer Motion.
-                        </p>
-                        <div class="mb-8">
-                            <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
-                                class="inline-flex items-center font-bold text-emerald-400 hover:text-emerald-300 transition-colors">
-                                Visit Live Site <i
-                                    class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i>
-                            </a>
-                        </div>
-                        <div
-                            class="flex flex-wrap gap-x-3 gap-y-1.5 text-sm font-bold text-[#94A3B8] uppercase tracking-wide">
-                            <span>Next.js</span> • <span>React</span> • <span>TypeScript</span> • <span>Tailwind
-                                CSS</span> • <span>shadcn/ui</span> • <span>Framer Motion</span> • <span>REST
-                                APIs</span> • <span>LangChain (AI)</span>
-                        </div>
-                    </div>
-                    <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
-                        class="w-full md:w-1/2 bg-slate-950/40 rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden flex items-center justify-center border border-[#1E293B] group/img">
-                        <picture class="block w-full h-full">
-                            <source srcset="delonti.webp" type="image/webp">
-                            <img src="delonti.webp" alt="Delonti RFID asset tracking and AI data analytics dashboard displaying real-time statistics and metrics." title="Delonti RFID and AI Analytics Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
-                        </picture>
-                    </a>
-                </article>
-
-                <article
-                    class="sticky-card card-3 bg-[#1D1126] text-[#F5F3F7] rounded-[2.5rem] md:rounded-[3rem] p-8 md:p-12 border border-[#3D1E4E] flex flex-col md:flex-row gap-10 group shadow-xl">
-                    <div class="w-full md:w-1/2 flex flex-col justify-center relative z-10">
-                        <div class="mb-6 flex flex-wrap gap-3">
-                            <span
-                                class="bg-white/10 text-[#C084FC] border border-[#A855F7]/20 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">Photography
-                                Platform</span>
-                            <span
-                                class="inline-flex items-center gap-1.5 text-xs text-amber-400 font-bold bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/20">
-                                <span class="w-1.5 h-1.5 bg-amber-500 rounded-full animate-pulse"></span> Internal Demo
-                            </span>
-                        </div>
-                        <h3 class="text-3xl md:text-4xl font-serif font-bold mb-4">Pallavi Photography</h3>
-                        <p class="text-[#D8D4DC] text-lg mb-8 leading-relaxed">
-                            Professional photography booking and portfolio platform. Built full-stack with Next.js
-                            frontend for fast performance, FastAPI backend with PostgreSQL for robust data handling, and
-                            SQLAlchemy ORM. Integrated MinIO for image storage, Docker for containerized deployment, and
-                            responsive design with Tailwind CSS.
-                        </p>
-                        <div class="mb-8">
-                            <a href="https://pallaviphotography.com/" target="_blank" rel="noopener noreferrer"
-                                class="inline-flex items-center font-bold text-[#C084FC] hover:text-[#D8B4FE] transition-colors">
-                                Visit Live Site <i
-                                    class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i>
-                            </a>
-                        </div>
-                        <div
-                            class="flex flex-wrap gap-x-3 gap-y-1.5 text-sm font-bold text-[#A78BFA] uppercase tracking-wide">
-                            <span>Next.js</span> • <span>React</span> • <span>TypeScript</span> • <span>FastAPI</span> •
-                            <span>PostgreSQL</span> • <span>Tailwind CSS</span> • <span>SQLAlchemy</span> •
-                            <span>Docker</span> • <span>MinIO</span>
-                        </div>
-                    </div>
-                    <a href="https://pallaviphotography.com/" target="_blank" rel="noopener noreferrer"
-                        class="w-full md:w-1/2 bg-purple-950/20 rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden flex items-center justify-center border border-[#3D1E4E] group/img">
-                        <picture class="block w-full h-full">
-                            <source srcset="pallavi-photography.webp" type="image/webp">
-                            <img src="pallavi-photography.webp" alt="Pallavi Photography client portfolio and booking management system showcasing user interface design." title="Pallavi Photography Booking Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
-                        </picture>
-                    </a>
-                </article>
-
-                <article
-                    class="sticky-card card-4 bg-[#9F1229] text-white rounded-[2.5rem] md:rounded-[3rem] p-8 md:p-12 border border-red-900 flex flex-col md:flex-row gap-10 group shadow-xl shadow-red-900/20">
-                    <div class="w-full md:w-1/2 flex flex-col justify-center relative z-10">
-                        <div class="mb-6">
-                            <span
-                                class="bg-black/20 text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border border-white/20">Corporate
-                                Site</span>
-                        </div>
-                        <h3 class="text-3xl md:text-4xl font-serif font-bold mb-4">Delq Solutions</h3>
-                        <p class="text-red-100/90 text-lg mb-8 leading-relaxed">
-                            High-performance corporate website. React.js frontend with Framer Motion animations,
-                            Three.js 3D elements, Tailwind CSS. FastAPI Python backend with PostgreSQL. Admin panel for
-                            content management.
-                        </p>
-                        <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
-                            class="inline-flex items-center font-bold text-white hover:text-red-200 transition-colors">
-                            Visit Live Site <i
-                                class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i>
+                        <a href="Md%20Muavviz%20Resume%20.pdf" download
+                            class="group px-8 py-4 bg-white/80 backdrop-blur-sm border-2 border-[#d4b5c0] text-[#3a4a4a] rounded-full font-bold hover:bg-white hover:border-[#2d5a5a] hover:shadow-lg transition-all flex items-center justify-center gap-2 text-center">
+                            Download Resume <i
+                                class="fas fa-download group-hover:translate-y-1 transition-transform duration-300"></i>
                         </a>
                     </div>
-                    <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
-                        class="w-full md:w-1/2 bg-black/20 rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden flex items-center justify-center group/img">
-                        <picture class="block w-full h-full">
-                            <source srcset="Delq.webp" type="image/webp">
-                            <img src="Delq.webp" alt="Delq Solutions corporate landing page dashboard featuring dark mode aesthetics and high-performance layout design." title="Delq Solutions Corporate Website Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
-                        </picture>
-                    </a>
+                </div>
+
+                <!-- Right Hero Column: Framed Headshot Card with Floating Tech Pills -->
+                <div class="lg:col-span-5 relative mt-6 lg:mt-0 reveal-up delay-200">
+                    <div class="relative mx-auto max-w-[380px] lg:max-w-none">
+                        
+                        <!-- Main Card Frame -->
+                        <div class="relative bg-white p-4 rounded-[2.5rem] shadow-2xl border-2 border-[#d4b5c0] transform lg:rotate-1 hover:rotate-0 transition-transform duration-500">
+                            <div class="h-[420px] md:h-[500px] w-full rounded-[2rem] overflow-hidden relative bg-[#F5F8F7]">
+                                <picture class="block w-full h-full">
+                                    <source srcset="Muavviz-Formal-suit.webp" type="image/webp">
+                                    <img src="Muavviz-Formal-suit.webp" alt="Photograph of Md Muavviz, a Full-Stack Software Engineer and SRM IST MCA Graduate specializing in web and mobile app development." title="Md Muavviz - Full-Stack Software Engineer" width="600" height="800" fetchpriority="high" decoding="async"
+                                        class="w-full h-full object-cover transition-all duration-700 hover:scale-105">
+                                </picture>
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#2d5a5a]/25 via-transparent to-transparent"></div>
+                                
+                                <div class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-md p-3.5 rounded-2xl border border-[#d4b5c0]/50 shadow-md">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <p class="text-xs font-bold text-[#2d5a5a]">Md Muavviz</p>
+                                            <p class="text-[11px] text-[#8a9a9a] font-semibold">Full-Stack Engineer</p>
+                                        </div>
+                                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#2d5a5a]/10 text-[#2d5a5a] text-[10px] font-bold">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-[#2d5a5a] animate-pulse"></span> Online
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Tech Capsules Around Card -->
+                        <div class="glass-capsule absolute -top-4 -left-4 px-4 py-2 rounded-2xl flex items-center gap-2 animate-float-1 z-20 shadow-md">
+                            <i class="fab fa-react text-cyan-500 text-lg"></i>
+                            <span class="font-bold text-xs text-[#3a4a4a]">React.js</span>
+                        </div>
+
+                        <div class="glass-capsule absolute top-1/3 -right-6 px-4 py-2 rounded-2xl flex items-center gap-2 animate-float-2 z-20 shadow-md">
+                            <i class="fab fa-python text-amber-600 text-lg"></i>
+                            <span class="font-bold text-xs text-[#3a4a4a]">Python</span>
+                        </div>
+
+                        <div class="glass-capsule absolute bottom-12 -left-6 px-4 py-2 rounded-2xl flex items-center gap-2 animate-float-4 z-20 shadow-md">
+                            <i class="fab fa-android text-sky-500 text-lg"></i>
+                            <span class="font-bold text-xs text-[#3a4a4a]">Flutter</span>
+                        </div>
+
+                        <div class="glass-capsule absolute -bottom-4 right-8 px-4 py-2 rounded-2xl flex items-center gap-2 animate-float-3 z-20 shadow-md">
+                            <i class="fas fa-database text-purple-600 text-lg"></i>
+                            <span class="font-bold text-xs text-[#3a4a4a]">PostgreSQL</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION: Asymmetric Editorial Timeline & Impact Index -->
+    <section class="curved-sheet sheet-about py-24 md:py-36 px-6" id="about">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 reveal-up">
+                <div>
+                    <h2 class="text-4xl sm:text-5xl md:text-7xl font-display font-extrabold text-[#2d5a5a] tracking-tight">
+                        Architecting systems <span class="text-[#8a9a9a] font-normal">that scale.</span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal-up">
+                
+                <!-- Left Editorial Narrative Block -->
+                <div class="lg:col-span-7 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2d5a5a]/10 text-[#2d5a5a] text-xs font-extrabold mb-8 border border-[#2d5a5a]/20">
+                            <i class="fas fa-award text-xs"></i> SRM IST MCA • CGPA 9.2 DISTINCTION
+                        </div>
+                        <p class="text-xl md:text-3xl text-[#3a4a4a] leading-relaxed font-sans font-medium mb-8">
+                            I'm <strong class="font-extrabold text-[#2d5a5a]">Muavviz</strong>, a full-stack software engineer and an <strong class="font-extrabold text-[#2d5a5a]">MCA graduate from SRM Institute (CGPA 9.2)</strong> who turns complex specs into production-ready software. I build modern web applications with <strong class="font-extrabold text-[#2d5a5a]">React/Next.js</strong>, craft mobile apps with <strong class="font-extrabold text-[#2d5a5a]">Flutter</strong>, and engineer backends in <strong class="font-extrabold text-[#2d5a5a]">Python</strong>. Having successfully <strong class="font-extrabold text-[#2d5a5a]">published apps on both Google Play Store and Apple App Store</strong>, I build resilient systems designed to run reliably at scale.
+                        </p>
+                    </div>
+
+                    <div class="pt-8 border-t border-[#2d5a5a]/20 flex flex-wrap items-center justify-between gap-4 text-xs font-extrabold text-[#8a9a9a] uppercase tracking-wider">
+                        <span class="flex items-center gap-2"><i class="fas fa-check text-[#2d5a5a]"></i> Clean Code Standards</span>
+                        <span class="flex items-center gap-2"><i class="fas fa-check text-[#2d5a5a]"></i> Mobile & Web Production</span>
+                        <span class="flex items-center gap-2"><i class="fas fa-check text-[#2d5a5a]"></i> Scalable Backends</span>
+                    </div>
+                </div>
+
+                <!-- Right Minimalist Milestone Rail (No Cards) -->
+                <div class="lg:col-span-5 space-y-8 pt-4 lg:pt-0">
+                    
+                    <!-- Milestone 1 -->
+                    <div class="pt-6 border-t-2 border-[#2d5a5a] group">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold tracking-widest text-[#d4b5c0] uppercase">01 / EDUCATION</span>
+                            <span class="text-xs font-extrabold text-[#2d5a5a] uppercase">Distinction</span>
+                        </div>
+                        <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a] mb-1">Academic Distinction</h3>
+                        <p class="text-sm text-[#8a9a9a] font-medium leading-relaxed">SRM Institute of Science and Technology — MCA with 9.2 CGPA.</p>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="pt-6 border-t-2 border-[#d4b5c0] group">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold tracking-widest text-[#d4b5c0] uppercase">02 / DEPLOYMENT</span>
+                            <span class="text-xs font-extrabold text-[#2d5a5a] uppercase">Store Published</span>
+                        </div>
+                        <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a] mb-1">Published Store Apps</h3>
+                        <p class="text-sm text-[#8a9a9a] font-medium leading-relaxed">Live applications published on Apple App Store & Google Play Store.</p>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="pt-6 border-t-2 border-[#2d5a5a]/40 group">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold tracking-widest text-[#d4b5c0] uppercase">03 / ARCHITECTURE</span>
+                            <span class="text-xs font-extrabold text-[#2d5a5a] uppercase">Full-Stack</span>
+                        </div>
+                        <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a] mb-1">Full-Stack Range</h3>
+                        <p class="text-sm text-[#8a9a9a] font-medium leading-relaxed">React, Next.js, Flutter, Python, FastAPI & PostgreSQL.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION: Developer Command Center Matrix (Row Ledger, No Cards) -->
+    <section class="curved-sheet sheet-skills py-24 md:py-36 px-6" id="skills">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 reveal-up pt-12 md:pt-0">
+                <div>
+                    <h2 class="text-4xl sm:text-5xl md:text-7xl font-display font-extrabold text-[#2d5a5a] tracking-tight">Developer Arsenal.</h2>
+                </div>
+                <p class="text-[#8a9a9a] font-semibold text-sm md:text-base max-w-md mt-4 md:mt-0">
+                    Production-proven frameworks and technologies for web, mobile, and backend architectures.
+                </p>
+            </div>
+
+            <!-- Command Center Ledger Rows -->
+            <div class="divide-y divide-[#2d5a5a]/15 border-t border-b border-[#2d5a5a]/20 reveal-up">
+                
+                <!-- Row 1: Languages -->
+                <div class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row">
+                    <div class="md:col-span-4 flex items-center gap-4">
+                        <span class="text-xs font-extrabold text-[#d4b5c0] tracking-widest">01</span>
+                        <div class="w-10 h-10 rounded-xl bg-[#2d5a5a]/10 text-[#2d5a5a] flex items-center justify-center text-lg font-bold">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a]">Languages</h3>
+                            <span class="text-xs text-[#8a9a9a] font-medium">Core programming & queries</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 flex flex-wrap gap-2.5">
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fab fa-python text-sm"></i> Python</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fab fa-js text-sm"></i> JavaScript</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fas fa-code text-sm"></i> TypeScript</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fas fa-database text-sm"></i> SQL</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fas fa-mobile-alt text-sm"></i> Dart</span>
+                    </div>
+                </div>
+
+                <!-- Row 2: Frontend Architecture -->
+                <div class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row">
+                    <div class="md:col-span-4 flex items-center gap-4">
+                        <span class="text-xs font-extrabold text-[#d4b5c0] tracking-widest">02</span>
+                        <div class="w-10 h-10 rounded-xl bg-[#d4b5c0]/30 text-[#2d5a5a] flex items-center justify-center text-lg font-bold">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a]">Frontend</h3>
+                            <span class="text-xs text-[#8a9a9a] font-medium">Responsive web platforms</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 flex flex-wrap gap-2.5">
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">React.js</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">Next.js</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">Vite</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">Tailwind CSS</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">HTML5 & CSS3</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">Framer Motion</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">shadcn/ui</span>
+                    </div>
+                </div>
+
+                <!-- Row 3: Mobile Apps -->
+                <div class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row">
+                    <div class="md:col-span-4 flex items-center gap-4">
+                        <span class="text-xs font-extrabold text-[#d4b5c0] tracking-widest">03</span>
+                        <div class="w-10 h-10 rounded-xl bg-[#2d5a5a]/10 text-[#2d5a5a] flex items-center justify-center text-lg font-bold">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a]">Mobile</h3>
+                            <span class="text-xs text-[#8a9a9a] font-medium">Published iOS & Android apps</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 flex flex-wrap gap-2.5">
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fab fa-android text-sky-500"></i> Flutter</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fas fa-fire text-amber-500"></i> Firebase</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">Riverpod</span>
+                    </div>
+                </div>
+
+                <!-- Row 4: Backend & AI -->
+                <div class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row">
+                    <div class="md:col-span-4 flex items-center gap-4">
+                        <span class="text-xs font-extrabold text-[#d4b5c0] tracking-widest">04</span>
+                        <div class="w-10 h-10 rounded-xl bg-[#d4b5c0]/30 text-[#2d5a5a] flex items-center justify-center text-lg font-bold">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a]">Backend & AI</h3>
+                            <span class="text-xs text-[#8a9a9a] font-medium">API architecture & AI tools</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 flex flex-wrap gap-2.5">
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">FastAPI</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">Flask</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">REST APIs</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">Authentication</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">LangChain (AI)</span>
+                    </div>
+                </div>
+
+                <!-- Row 5: Databases -->
+                <div class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row">
+                    <div class="md:col-span-4 flex items-center gap-4">
+                        <span class="text-xs font-extrabold text-[#d4b5c0] tracking-widest">05</span>
+                        <div class="w-10 h-10 rounded-xl bg-[#2d5a5a]/10 text-[#2d5a5a] flex items-center justify-center text-lg font-bold">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a]">Databases</h3>
+                            <span class="text-xs text-[#8a9a9a] font-medium">Relational data persistence</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 flex flex-wrap gap-2.5">
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fas fa-database text-purple-600"></i> PostgreSQL</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fas fa-table text-sky-600"></i> MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Row 6: Infrastructure -->
+                <div class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row">
+                    <div class="md:col-span-4 flex items-center gap-4">
+                        <span class="text-xs font-extrabold text-[#d4b5c0] tracking-widest">06</span>
+                        <div class="w-10 h-10 rounded-xl bg-[#d4b5c0]/30 text-[#2d5a5a] flex items-center justify-center text-lg font-bold">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a]">Infrastructure</h3>
+                            <span class="text-xs text-[#8a9a9a] font-medium">DevOps & toolchains</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 flex flex-wrap gap-2.5">
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fab fa-git-alt text-orange-500"></i> Git</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fab fa-github"></i> GitHub</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default flex items-center gap-2"><i class="fab fa-docker text-blue-500"></i> Docker</span>
+                        <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] font-bold text-xs border border-[#2d5a5a]/15 hover:bg-[#2d5a5a] hover:text-white transition-all cursor-default">MinIO</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK SECTION: Editorial Magazine Showcase (No Cards) -->
+    <section class="curved-sheet sheet-work py-24 md:py-36 px-6" id="work">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-20 reveal-up pt-12 md:pt-0">
+                <div>
+                    <h2 class="text-4xl sm:text-5xl md:text-7xl font-display font-extrabold text-[#2d5a5a] tracking-tight">Shipped Products.</h2>
+                </div>
+                <span class="text-[#8a9a9a] font-semibold text-sm md:text-base mt-4 md:mt-0">Production deployments</span>
+            </div>
+
+            <div class="space-y-24">
+
+                <!-- Project 1: WQTC (Hero Editorial Spread) -->
+                <article class="reveal-up">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center pb-16 border-b border-[#2d5a5a]/20">
+                        <div class="lg:col-span-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center gap-3 mb-6">
+                                    <span class="text-5xl font-display font-black text-[#d4b5c0]">01</span>
+                                    <span class="bg-[#2d5a5a] text-white px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-widest">Published App</span>
+                                </div>
+                                <h3 class="text-3xl md:text-5xl font-display font-extrabold text-[#2d5a5a] mb-6 tracking-tight">Word for Word Quran (WQTC)</h3>
+                                <p class="text-[#3a4a4a] text-lg md:text-xl mb-8 leading-relaxed font-medium">
+                                    Developed a cross-platform educational application published on Google Play Store and Apple App Store. Implemented authentication, learning modules, prayer features, Firebase integration and REST API connectivity. Designed responsive interfaces and managed application state using Riverpod.
+                                </p>
+                            </div>
+
+                            <div>
+                                <div class="flex flex-wrap gap-2.5 mb-8 text-xs font-bold">
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">Flutter</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">Dart</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">Firebase</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">Riverpod</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">REST APIs</span>
+                                </div>
+
+                                <a href="https://play.google.com/store/apps/details?id=com.delqsolutions.wqtc_app&pcampaignid=web_share" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-between gap-4 pl-8 pr-3 py-3 rounded-full bg-[#2d5a5a] text-white font-extrabold text-sm hover:bg-[#1d3a3a] transition-all shadow-lg group">
+                                    <span>View Store Listing</span>
+                                    <span class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-white text-xs group-hover:translate-x-0.5 transition-transform">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <a href="https://play.google.com/store/apps/details?id=com.delqsolutions.wqtc_app&pcampaignid=web_share" target="_blank" rel="noopener noreferrer"
+                            class="lg:col-span-6 bg-[#F5F8F7] rounded-3xl h-80 md:h-[420px] overflow-hidden border border-[#2d5a5a]/20 group/img flex items-center justify-center p-3 relative shadow-xl">
+                            <picture class="block w-full h-full">
+                                <source srcset="wqtc.webp" type="image/webp">
+                                <img src="wqtc.webp" alt="Word for Word Quran (WQTC) mobile application preview highlighting Quran translation and learning features." title="Word for Word Quran (WQTC) Mobile Application Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-2xl group-hover/img:scale-105 transition-transform duration-700">
+                            </picture>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: Delonti (Asymmetric Left-Image Spread) -->
+                <article class="reveal-up">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center pb-16 border-b border-[#2d5a5a]/20">
+                        <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
+                            class="lg:col-span-6 bg-[#F5F8F7] rounded-3xl h-80 md:h-[420px] overflow-hidden border border-[#d4b5c0]/50 group/img flex items-center justify-center p-3 relative shadow-xl order-2 lg:order-1">
+                            <picture class="block w-full h-full">
+                                <source srcset="delonti.webp" type="image/webp">
+                                <img src="delonti.webp" alt="Delonti RFID asset tracking and AI data analytics dashboard displaying real-time statistics and metrics." title="Delonti RFID and AI Analytics Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-2xl group-hover/img:scale-105 transition-transform duration-700">
+                            </picture>
+                        </a>
+
+                        <div class="lg:col-span-6 flex flex-col justify-between order-1 lg:order-2 pl-0 lg:pl-6 border-l-0 lg:border-l-2 border-[#d4b5c0]">
+                            <div>
+                                <div class="flex items-center gap-3 mb-6">
+                                    <span class="text-5xl font-display font-black text-[#d4b5c0]">02</span>
+                                    <span class="bg-[#d4b5c0] text-[#2d5a5a] px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-widest">RFID + AI Platform</span>
+                                    <span class="inline-flex items-center gap-1.5 text-xs text-[#2d5a5a] font-bold bg-[#2d5a5a]/10 px-3 py-1 rounded-full border border-[#2d5a5a]/20">
+                                        <span class="w-1.5 h-1.5 bg-[#2d5a5a] rounded-full animate-pulse"></span> Deploying
+                                    </span>
+                                </div>
+                                <h3 class="text-3xl md:text-5xl font-display font-extrabold text-[#2d5a5a] mb-6 tracking-tight">Delonti</h3>
+                                <p class="text-[#3a4a4a] text-lg md:text-xl mb-8 leading-relaxed font-medium">
+                                    Enterprise RFID and AI platform for intelligent asset tracking and management. Built with Next.js for server-side rendering, React for dynamic components, and LangChain for AI-powered analytics. Features real-time data processing, responsive design with Tailwind CSS and shadcn/ui components, and smooth animations with Framer Motion.
+                                </p>
+                            </div>
+
+                            <div>
+                                <div class="flex flex-wrap gap-2.5 mb-8 text-xs font-bold">
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">Next.js</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">React</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">TypeScript</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">Tailwind CSS</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">shadcn/ui</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">LangChain (AI)</span>
+                                </div>
+
+                                <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-between gap-4 pl-8 pr-3 py-3 rounded-full bg-[#2d5a5a] text-white font-extrabold text-sm hover:bg-[#1d3a3a] transition-all shadow-lg group">
+                                    <span>Visit Live Site</span>
+                                    <span class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-white text-xs group-hover:translate-x-0.5 transition-transform">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Pallavi Photography (Asymmetric Right-Image Spread) -->
+                <article class="reveal-up">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center pb-16 border-b border-[#2d5a5a]/20">
+                        <div class="lg:col-span-6 flex flex-col justify-between pr-0 lg:pr-6 border-r-0 lg:border-r-2 border-[#2d5a5a]/20">
+                            <div>
+                                <div class="flex items-center gap-3 mb-6">
+                                    <span class="text-5xl font-display font-black text-[#d4b5c0]">03</span>
+                                    <span class="bg-[#d4b5c0]/30 text-[#2d5a5a] border border-[#d4b5c0] px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-widest">Photography Platform</span>
+                                    <span class="inline-flex items-center gap-1.5 text-xs text-[#2d5a5a] font-bold bg-[#2d5a5a]/10 px-3 py-1 rounded-full border border-[#2d5a5a]/20">
+                                        <span class="w-1.5 h-1.5 bg-[#2d5a5a] rounded-full animate-pulse"></span> Internal Demo
+                                    </span>
+                                </div>
+                                <h3 class="text-3xl md:text-5xl font-display font-extrabold text-[#2d5a5a] mb-6 tracking-tight">Pallavi Photography</h3>
+                                <p class="text-[#3a4a4a] text-lg md:text-xl mb-8 leading-relaxed font-medium">
+                                    Professional photography booking and portfolio platform. Built full-stack with Next.js frontend for fast performance, FastAPI backend with PostgreSQL for robust data handling, and SQLAlchemy ORM. Integrated MinIO for image storage, Docker for containerized deployment, and responsive design with Tailwind CSS.
+                                </p>
+                            </div>
+
+                            <div>
+                                <div class="flex flex-wrap gap-2.5 mb-8 text-xs font-bold">
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">Next.js</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">React</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">FastAPI</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">PostgreSQL</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">Docker</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#2d5a5a]/20">MinIO</span>
+                                </div>
+
+                                <a href="https://pallaviphotography.com/" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-between gap-4 pl-8 pr-3 py-3 rounded-full bg-[#2d5a5a] text-white font-extrabold text-sm hover:bg-[#1d3a3a] transition-all shadow-lg group">
+                                    <span>Visit Live Site</span>
+                                    <span class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-white text-xs group-hover:translate-x-0.5 transition-transform">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <a href="https://pallaviphotography.com/" target="_blank" rel="noopener noreferrer"
+                            class="lg:col-span-6 bg-[#F5F8F7] rounded-3xl h-80 md:h-[420px] overflow-hidden border border-[#2d5a5a]/20 group/img flex items-center justify-center p-3 relative shadow-xl">
+                            <picture class="block w-full h-full">
+                                <source srcset="pallavi-photography.webp" type="image/webp">
+                                <img src="pallavi-photography.webp" alt="Pallavi Photography client portfolio and booking management system showcasing user interface design." title="Pallavi Photography Booking Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-2xl group-hover/img:scale-105 transition-transform duration-700">
+                            </picture>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4: Delq Solutions (Full-Width Corporate Showcase) -->
+                <article class="reveal-up">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <div class="lg:col-span-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center gap-3 mb-6">
+                                    <span class="text-5xl font-display font-black text-[#d4b5c0]">04</span>
+                                    <span class="bg-[#d4b5c0] text-[#2d5a5a] px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-widest">Corporate Site</span>
+                                </div>
+                                <h3 class="text-3xl md:text-5xl font-display font-extrabold text-[#2d5a5a] mb-6 tracking-tight">Delq Solutions</h3>
+                                <p class="text-[#3a4a4a] text-lg md:text-xl mb-8 leading-relaxed font-medium">
+                                    High-performance corporate website. React.js frontend with Framer Motion animations, Three.js 3D elements, Tailwind CSS. FastAPI Python backend with PostgreSQL. Admin panel for content management.
+                                </p>
+                            </div>
+
+                            <div>
+                                <div class="flex flex-wrap gap-2.5 mb-8 text-xs font-bold">
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">React.js</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">Framer Motion</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">Three.js</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">FastAPI</span>
+                                    <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">PostgreSQL</span>
+                                </div>
+
+                                <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-between gap-4 pl-8 pr-3 py-3 rounded-full bg-[#2d5a5a] text-white font-extrabold text-sm hover:bg-[#1d3a3a] transition-all shadow-lg group">
+                                    <span>Visit Live Site</span>
+                                    <span class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-white text-xs group-hover:translate-x-0.5 transition-transform">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
+                            class="lg:col-span-6 bg-[#F5F8F7] rounded-3xl h-80 md:h-[420px] overflow-hidden border border-[#d4b5c0]/50 group/img flex items-center justify-center p-3 relative shadow-xl">
+                            <picture class="block w-full h-full">
+                                <source srcset="Delq.webp" type="image/webp">
+                                <img src="Delq.webp" alt="Delq Solutions corporate landing page dashboard featuring dark mode aesthetics and high-performance layout design." title="Delq Solutions Corporate Website Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-2xl group-hover/img:scale-105 transition-transform duration-700">
+                            </picture>
+                        </a>
+                    </div>
                 </article>
 
             </div>
         </div>
     </section>
 
-    <section class="curved-sheet sheet-certs py-16 md:py-24 px-6" id="certifications">
-        <div class="max-w-5xl mx-auto">
-            <div
-                class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 reveal-up pt-12 md:pt-0">
+    <!-- CERTIFICATIONS SECTION: Minimalist Executive Credential Ledger (No Cards) -->
+    <section class="curved-sheet sheet-certs py-24 md:py-36 px-6" id="certifications">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 reveal-up pt-12 md:pt-0">
                 <div>
-                    <p class="text-sm font-bold tracking-widest uppercase text-gray-500 mb-2">Recognition</p>
-                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-soft-black">Certifications & Awards.</h2>
+                    <h2 class="text-4xl sm:text-5xl md:text-7xl font-display font-extrabold text-[#2d5a5a] tracking-tight">Certifications & Awards.</h2>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 reveal-up">
-                <!-- Card 1: AWS Cloud Practitioner -->
+            <!-- Sleek Horizontal Credential Table Ledger -->
+            <div class="divide-y divide-[#2d5a5a]/20 border-t border-b border-[#2d5a5a]/25 reveal-up">
+                
+                <!-- Credential Row 1 -->
                 <a role="article" aria-label="AWS Certified Cloud Practitioner Credential Verification" href="https://www.credly.com/badges/1a21dc37-c001-4dbe-a501-c71b6282b010/public_url" target="_blank" rel="noopener noreferrer"
-                    class="group p-8 rounded-[2rem] bg-white hover:bg-cream/45 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-200/60 flex flex-col justify-between h-full">
-                    <div class="flex items-start justify-between mb-6">
-                        <div
-                            class="w-12 h-12 rounded-full bg-[#FF9900]/10 flex items-center justify-center text-[#FF9900] group-hover:bg-[#FF9900] group-hover:text-white transition-all duration-300">
-                            <i class="fab fa-aws text-2xl"></i>
+                    class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row group">
+                    <div class="md:col-span-5 flex items-center gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-[#2d5a5a]/10 flex items-center justify-center text-[#2d5a5a] group-hover:bg-[#2d5a5a] group-hover:text-white transition-all text-2xl font-black shrink-0">
+                            <i class="fab fa-aws"></i>
                         </div>
-                        <span class="text-[10px] font-bold text-gray-400 tracking-wider uppercase">AWS Certified</span>
+                        <div>
+                            <span class="text-[10px] font-extrabold text-[#8a9a9a] uppercase tracking-widest block mb-1">AWS Certified</span>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a] group-hover:text-[#1d3a3a]">AWS Cloud Practitioner</h3>
+                        </div>
                     </div>
-                    <div>
-                        <h3 class="text-xl font-bold text-soft-black mb-2 group-hover:text-[#2DCD7A] transition-colors">
-                            AWS Cloud Practitioner</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">Credential validating foundational cloud
-                            computing knowledge and overall understanding of the AWS Cloud platform.</p>
+                    <div class="md:col-span-5">
+                        <p class="text-sm text-[#8a9a9a] font-medium leading-relaxed">Credential validating foundational cloud computing knowledge and overall understanding of the AWS Cloud platform.</p>
+                    </div>
+                    <div class="md:col-span-2 flex justify-start md:justify-end">
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold text-[#2d5a5a] group-hover:translate-x-1 transition-transform">
+                            Verify on Credly <i class="fas fa-arrow-right text-[10px]"></i>
+                        </span>
                     </div>
                 </a>
 
+                <!-- Credential Row 2 -->
                 <a role="article" aria-label="AWS re/Start Graduate Credential Verification" href="https://www.credly.com/badges/1bc11b40-2a55-4daf-b45c-5a226defe458/public_url" target="_blank" rel="noopener noreferrer"
-                    class="group p-8 rounded-[2rem] bg-white hover:bg-cream/45 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-200/60 flex flex-col justify-between h-full">
-                    <div class="flex items-start justify-between mb-6">
-                        <div
-                            class="w-12 h-12 rounded-full bg-[#FF9900]/10 flex items-center justify-center text-[#FF9900] group-hover:bg-[#FF9900] group-hover:text-white transition-all duration-300">
-                            <i class="fas fa-graduation-cap text-xl"></i>
+                    class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row group">
+                    <div class="md:col-span-5 flex items-center gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-[#d4b5c0]/30 flex items-center justify-center text-[#2d5a5a] group-hover:bg-[#d4b5c0] group-hover:text-[#2d5a5a] transition-all text-xl font-black shrink-0">
+                            <i class="fas fa-graduation-cap"></i>
                         </div>
-                        <span class="text-[10px] font-bold text-gray-400 tracking-wider uppercase">AWS Program</span>
+                        <div>
+                            <span class="text-[10px] font-extrabold text-[#8a9a9a] uppercase tracking-widest block mb-1">AWS Program</span>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a] group-hover:text-[#1d3a3a]">AWS re/Start Graduate</h3>
+                        </div>
                     </div>
-                    <div>
-                        <h3 class="text-xl font-bold text-soft-black mb-2 group-hover:text-[#2DCD7A] transition-colors">
-                            AWS re/Start Graduate</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">Full-time classroom-based training program that
-                            covers fundamental AWS Cloud skills as well as practical career mentorship.</p>
+                    <div class="md:col-span-5">
+                        <p class="text-sm text-[#8a9a9a] font-medium leading-relaxed">Full-time classroom training covering fundamental AWS Cloud skills and practical career mentorship.</p>
+                    </div>
+                    <div class="md:col-span-2 flex justify-start md:justify-end">
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold text-[#2d5a5a] group-hover:translate-x-1 transition-transform">
+                            Verify Credential <i class="fas fa-arrow-right text-[10px]"></i>
+                        </span>
                     </div>
                 </a>
 
+                <!-- Credential Row 3 -->
                 <a role="article" aria-label="HackerRank Python Certification Profile Verification" href="https://www.hackerrank.com/profile/mdmuavviz" target="_blank" rel="noopener noreferrer"
-                    class="group p-8 rounded-[2rem] bg-white hover:bg-cream/45 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 border border-gray-200/60 flex flex-col justify-between h-full">
-                    <div class="flex items-start justify-between mb-6">
-                        <div
-                            class="w-12 h-12 rounded-full bg-[#2EC866]/10 flex items-center justify-center text-[#2EC866] group-hover:bg-[#2EC866] group-hover:text-white transition-all duration-300">
-                            <i class="fab fa-hackerrank text-xl"></i>
+                    class="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center ledger-row group">
+                    <div class="md:col-span-5 flex items-center gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-[#2d5a5a]/10 flex items-center justify-center text-[#2d5a5a] group-hover:bg-[#2d5a5a] group-hover:text-white transition-all text-xl font-black shrink-0">
+                            <i class="fab fa-hackerrank"></i>
                         </div>
-                        <span class="text-[10px] font-bold text-gray-400 tracking-wider uppercase">HackerRank
-                            Certified</span>
+                        <div>
+                            <span class="text-[10px] font-extrabold text-[#8a9a9a] uppercase tracking-widest block mb-1">HackerRank Certified</span>
+                            <h3 class="text-2xl font-display font-extrabold text-[#2d5a5a] group-hover:text-[#1d3a3a]">Python Certification</h3>
+                        </div>
                     </div>
-                    <div>
-                        <h3 class="text-xl font-bold text-soft-black mb-2 group-hover:text-[#2DCD7A] transition-colors">
-                            Python Certification</h3>
-                        <p class="text-gray-500 text-sm leading-relaxed">Credential validating proficiency in Python
-                            programming concepts, data structures, and algorithms.</p>
+                    <div class="md:col-span-5">
+                        <p class="text-sm text-[#8a9a9a] font-medium leading-relaxed">Credential validating proficiency in Python programming concepts, data structures, and algorithms.</p>
+                    </div>
+                    <div class="md:col-span-2 flex justify-start md:justify-end">
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold text-[#2d5a5a] group-hover:translate-x-1 transition-transform">
+                            HackerRank Profile <i class="fas fa-arrow-right text-[10px]"></i>
+                        </span>
                     </div>
                 </a>
+
             </div>
         </div>
     </section>
 
     </main>
 
-    <footer class="bg-[#050505] text-cream py-20 md:py-32 px-6 relative z-0 overflow-hidden" id="contact">
-        <div class="absolute inset-0 opacity-20 pointer-events-none"
-            style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noise%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noise)%22 opacity=%220.5%22/%3E%3C/svg%3E');">
-        </div>
-
+    <footer class="bg-[#F5F8F7] text-[#3a4a4a] py-20 md:py-32 px-6 relative z-0 overflow-hidden border-t border-[#d4b5c0]/30" id="contact">
         <div class="max-w-6xl mx-auto relative z-10">
             <div class="flex flex-col md:flex-row justify-between items-start mb-16 md:mb-24">
                 <div class="reveal-up">
-                    <h2 class="text-5xl md:text-8xl font-serif font-bold mb-6 leading-tight">
+                    <h2 class="text-5xl md:text-8xl font-serif font-bold text-[#2d5a5a] mb-6 leading-tight">
                         Let's build <br>
-                        <span class="text-gray-400">something great.</span>
+                        <span class="text-[#8a9a9a]">something great.</span>
                     </h2>
                     <a href="mailto:muhammedmuavviz@gmail.com" aria-label="Email Muhammed Muavviz"
-                        class="footer-link inline-block text-xl md:text-3xl font-medium border-b border-gray-700 pb-2 hover:border-accent-green transition-colors break-all">
+                        class="footer-link inline-block text-xl md:text-3xl font-medium border-b border-[#d4b5c0] pb-2 hover:border-[#2d5a5a] transition-colors break-all">
                         <span class="footer-text-hover">muhammedmuavviz@gmail.com</span>
                     </a>
                 </div>
 
                 <div class="mt-12 md:mt-0 flex gap-4 reveal-up delay-100">
                     <a rel="me" aria-label="LinkedIn Profile" href="https://linkedin.com/in/md-muavviz" target="_blank"
-                        class="w-16 h-16 rounded-full border border-gray-700 flex items-center justify-center hover:bg-accent-green hover:text-soft-black hover:border-accent-green transition-all duration-300">
+                        class="w-16 h-16 rounded-full border border-[#d4b5c0] text-[#3a4a4a] flex items-center justify-center hover:bg-[#d4b5c0] hover:text-white hover:border-[#d4b5c0] transition-all duration-300 shadow-sm">
                         <i class="fab fa-linkedin-in text-xl"></i>
                     </a>
                     <a rel="me" aria-label="GitHub Profile" href="https://github.com/muavviz07" target="_blank"
-                        class="w-16 h-16 rounded-full border border-gray-700 flex items-center justify-center hover:bg-white hover:text-soft-black hover:border-white transition-all duration-300">
+                        class="w-16 h-16 rounded-full border border-[#d4b5c0] text-[#3a4a4a] flex items-center justify-center hover:bg-[#2d5a5a] hover:text-white hover:border-[#2d5a5a] transition-all duration-300 shadow-sm">
                         <i class="fab fa-github text-xl"></i>
                     </a>
                 </div>
             </div>
 
             <div
-                class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 border-t border-gray-800 pt-16 text-sm text-gray-400 reveal-up delay-200">
+                class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 border-t border-[#d4b5c0]/30 pt-16 text-sm text-[#8a9a9a] reveal-up delay-200">
                 <div class="col-span-1 md:col-span-2">
-                    <p class="mb-4">Md Muavviz — Software Engineer</p>
+                    <p class="mb-4 text-[#3a4a4a]">Md Muavviz — Software Engineer</p>
                     <p>&copy; <span id="year"></span> All Rights Reserved.</p>
                 </div>
                 <div>
-                    <p class="text-white font-bold mb-4 uppercase tracking-widest text-xs">Navigation</p>
+                    <p class="text-[#2d5a5a] font-bold mb-4 uppercase tracking-widest text-xs">Navigation</p>
                     <ul class="space-y-2">
-                        <li><a href="#about" class="hover:text-accent-green transition-colors">About</a></li>
-                        <li><a href="#skills" class="hover:text-accent-green transition-colors">Toolkit</a></li>
-                        <li><a href="#work" class="hover:text-accent-green transition-colors">Work</a></li>
+                        <li><a href="#about" class="hover:text-[#2d5a5a] transition-colors">About</a></li>
+                        <li><a href="#skills" class="hover:text-[#2d5a5a] transition-colors">Toolkit</a></li>
+                        <li><a href="#work" class="hover:text-[#2d5a5a] transition-colors">Work</a></li>
                         <li><a href="#certifications"
-                                class="hover:text-accent-green transition-colors">Certifications</a></li>
+                                class="hover:text-[#2d5a5a] transition-colors">Certifications</a></li>
                     </ul>
                 </div>
                 <div>
-                    <p class="text-white font-bold mb-4 uppercase tracking-widest text-xs">Status</p>
+                    <p class="text-[#2d5a5a] font-bold mb-4 uppercase tracking-widest text-xs">Status</p>
                     <div class="flex items-center gap-2">
                         <span class="relative flex h-3 w-3">
                             <span
-                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#2d5a5a] opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-3 w-3 bg-[#2d5a5a]"></span>
                         </span>
-                        <span>Open to Opportunities</span>
+                        <span class="text-[#3a4a4a]">Open to Opportunities</span>
                     </div>
                 </div>
             </div>
 
             <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Scroll to top of page"
-                class="absolute right-0 bottom-8 md:bottom-16 w-12 h-12 flex items-center justify-center text-gray-400 hover:text-white transition-colors">
+                class="absolute right-0 bottom-8 md:bottom-16 w-12 h-12 flex items-center justify-center text-[#8a9a9a] hover:text-[#2d5a5a] transition-colors">
                 <i class="fas fa-arrow-up"></i>
             </button>
         </div>

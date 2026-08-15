@@ -4,11 +4,20 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'cream': '#F3F1EB',
-        'charcoal': '#1a1a1a',
-        'soft-black': '#111111',
-        'accent-green': '#2DCD7A',
-        'paper-warm': '#EFECE6',
+        'sage-primary': '#2d5a5a',
+        'sage-green': '#2d5a5a',
+        'blush-primary': '#d4b5c0',
+        'blush-pink': '#d4b5c0',
+        'sage-cream': '#F5F8F7',
+        'blush-cream': '#FBF8F8',
+        'charcoal': '#3a4a4a',
+        'sage-gray': '#8a9a9a',
+        'blush-gray': '#b8a9b3',
+        'sage-dark': '#1d3a3a',
+        'cream': '#F5F8F7',
+        'paper-warm': '#FBF8F8',
+        'soft-black': '#3a4a4a',
+        'accent-green': '#2d5a5a',
       },
       fontFamily: {
         serif: ['Fraunces', 'serif'],
