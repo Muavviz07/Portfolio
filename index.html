@@ -627,18 +627,16 @@
 
     <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:bg-white focus:text-soft-black focus:px-4 focus:py-2 focus:rounded-md focus:shadow-md focus:border focus:border-gray-200">Skip to content</a>
 
-    <div id="loader">
-        <div class="flex flex-col items-center">
-            <div class="text-5xl md:text-7xl font-serif font-bold text-[#2d5a5a] flex items-end tracking-tighter mb-4">
-                Muavviz<span
-                    class="text-[#d4b5c0] text-6xl md:text-8xl inline-block animate-bounce-heavy ml-1">.</span>
-            </div>
-
-            <div class="w-32 h-1 bg-[#d4b5c0]/30 rounded-full overflow-hidden mt-2">
-                <div class="h-full bg-[#2d5a5a] shadow-[0_0_12px_rgba(45,90,90,0.3)] animate-progress"></div>
-            </div>
-            <p class="text-[#8a9a9a] mt-3 text-xs tracking-[0.3em] uppercase opacity-70">Building..</p>
+    <!-- Dennis Snellenberg Typography & Curved SVG Path Preloader -->
+    <div id="loader" class="fixed inset-0 z-[200] flex items-center justify-center bg-[#1d3a3a] text-white overflow-hidden pointer-events-auto will-change-transform">
+        <div class="relative z-10 flex items-center gap-4 text-4xl sm:text-6xl md:text-8xl font-display font-extrabold tracking-tight h-24 md:h-36 overflow-hidden">
+            <span class="w-3 h-3 md:w-5 md:h-5 rounded-full bg-[#d4b5c0] inline-block animate-pulse shrink-0"></span>
+            <span id="loader-word" class="text-white inline-block transition-all duration-200 transform translate-y-0 opacity-100">Hello</span>
         </div>
+
+        <svg class="absolute top-0 left-0 w-full h-[130vh] pointer-events-none fill-[#1d3a3a] -z-10" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+            <path id="loader-svg-path" d="M0 0 L1000 0 L1000 800 Q500 1150 0 800 Z"></path>
+        </svg>
     </div>
 
     <nav class="absolute w-full z-50 top-0 transition-all duration-300" id="navbar">
@@ -1069,7 +1067,7 @@
                 <!-- Project 2: Delonti (Asymmetric Left-Image Spread) -->
                 <article class="reveal-up">
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center pb-16 border-b border-[#2d5a5a]/20">
-                        <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
+                        <a href="https://delonti.com/" target="_blank" rel="noopener noreferrer"
                             class="lg:col-span-6 bg-gradient-to-br from-[#F5F8F7] to-[#FBF8F8] rounded-3xl h-80 md:h-[420px] overflow-hidden border border-[#d4b5c0]/50 group/img flex items-center justify-center p-3 relative shadow-2xl order-2 lg:order-1">
                             <picture class="block w-full h-full">
                                 <source srcset="delonti.png" type="image/png">
@@ -1103,7 +1101,7 @@
                                     <span class="px-4 py-2 rounded-xl bg-[#F5F8F7] text-[#2d5a5a] border border-[#d4b5c0]">LangChain (AI)</span>
                                 </div>
 
-                                <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
+                                <a href="https://delonti.com/" target="_blank" rel="noopener noreferrer"
                                     class="inline-flex items-center justify-between gap-4 pl-8 pr-3 py-3 rounded-full bg-[#2d5a5a] text-white font-extrabold text-sm hover:bg-[#1d3a3a] transition-all shadow-lg group">
                                     <span>Visit Live Site</span>
                                     <span class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-white text-xs group-hover:translate-x-0.5 transition-transform">
@@ -1164,10 +1162,19 @@
                     </div>
                 </article>
 
-                <!-- Project 4: Delq Solutions (Full-Width Corporate Showcase) -->
+                <!-- Project 4: Delq Solutions (Full-Width Corporate Showcase - Left Image) -->
                 <article class="reveal-up">
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                        <div class="lg:col-span-6 flex flex-col justify-between">
+                        <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
+                            class="lg:col-span-6 bg-gradient-to-br from-[#F5F8F7] to-[#FBF8F8] rounded-3xl h-80 md:h-[420px] overflow-hidden border border-[#d4b5c0]/50 group/img flex items-center justify-center p-3 relative shadow-2xl order-2 lg:order-1">
+                            <picture class="block w-full h-full">
+                                <source srcset="Delq.png" type="image/png">
+                                <source srcset="Delq.webp" type="image/webp">
+                                <img src="Delq.png" alt="Delq Solutions corporate landing page dashboard featuring dark mode aesthetics and high-performance layout design." title="Delq Solutions Corporate Website Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-2xl group-hover/img:scale-[1.03] transition-transform duration-700 shadow-md">
+                            </picture>
+                        </a>
+
+                        <div class="lg:col-span-6 flex flex-col justify-between order-1 lg:order-2 pl-0 lg:pl-6 border-l-0 lg:border-l-2 border-[#d4b5c0]">
                             <div>
                                 <div class="flex items-center gap-3 mb-6">
                                     <span class="text-5xl font-display font-black text-[#d4b5c0]">04</span>
@@ -1197,15 +1204,6 @@
                                 </a>
                             </div>
                         </div>
-
-                        <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
-                            class="lg:col-span-6 bg-gradient-to-br from-[#F5F8F7] to-[#FBF8F8] rounded-3xl h-80 md:h-[420px] overflow-hidden border border-[#d4b5c0]/50 group/img flex items-center justify-center p-3 relative shadow-2xl">
-                            <picture class="block w-full h-full">
-                                <source srcset="Delq.png" type="image/png">
-                                <source srcset="Delq.webp" type="image/webp">
-                                <img src="Delq.png" alt="Delq Solutions corporate landing page dashboard featuring dark mode aesthetics and high-performance layout design." title="Delq Solutions Corporate Website Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-2xl group-hover/img:scale-[1.03] transition-transform duration-700 shadow-md">
-                            </picture>
-                        </a>
                     </div>
                 </article>
 
@@ -1365,17 +1363,95 @@
             document.getElementById('year').textContent = new Date().getFullYear();
         });
 
-        // LOADER Logic
-        window.addEventListener('load', () => {
+        // Dennis Snellenberg Typography & Curved SVG Path Preloader Engine
+        document.addEventListener('DOMContentLoaded', () => {
             const loader = document.getElementById('loader');
+            const loaderWord = document.getElementById('loader-word');
+            const svgPath = document.getElementById('loader-svg-path');
+            if (!loader || !loaderWord || !svgPath) return;
 
-            setTimeout(() => {
-                loader.classList.add('slide-up');
+            const words = [
+                "Hello",
+                "Bonjour",
+                "Ciao",
+                "Olà",
+                "مرحبا",
+                "Namaste",
+                "Welcome",
+                "Muavviz."
+            ];
+
+            let index = 0;
+
+            function nextWord() {
+                if (index >= words.length - 1) {
+                    setTimeout(startCurvedExitAnimation, 180);
+                    return;
+                }
+
+                // 1. Smooth Fade Out & Slide Up current word
+                loaderWord.style.opacity = '0';
+                loaderWord.style.transform = 'translateY(-24px)';
 
                 setTimeout(() => {
-                    loader.remove();
-                }, 1000);
-            }, 2000);
+                    index++;
+                    loaderWord.textContent = words[index];
+                    
+                    // 2. Position next word below viewport
+                    loaderWord.style.transition = 'none';
+                    loaderWord.style.transform = 'translateY(24px)';
+
+                    // Force Reflow for clean transition
+                    void loaderWord.offsetWidth;
+
+                    // 3. Smooth Fade In & Slide Up to center position
+                    loaderWord.style.transition = 'transform 0.18s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.18s ease';
+                    loaderWord.style.opacity = '1';
+                    loaderWord.style.transform = 'translateY(0px)';
+
+                    setTimeout(nextWord, 210);
+                }, 130);
+            }
+
+            // Trigger initial word sequence
+            setTimeout(nextWord, 250);
+
+            function startCurvedExitAnimation() {
+                let startTime = null;
+                const duration = 950; // ms
+
+                // Custom Dennis Snellenberg Easing: cubic-bezier(0.76, 0, 0.24, 1)
+                function cubicBezierEase(t) {
+                    return t < 0.5 
+                        ? 4 * t * t * t 
+                        : 1 - Math.pow(-2 * t + 2, 3) / 2;
+                }
+
+                function animate(currentTime) {
+                    if (!startTime) startTime = currentTime;
+                    const elapsed = currentTime - startTime;
+                    let progress = Math.min(elapsed / duration, 1);
+                    const ease = cubicBezierEase(progress);
+
+                    // Container translateY slide-up offscreen
+                    loader.style.transform = `translateY(-${ease * 100}%)`;
+
+                    // Dynamic SVG curved bottom arc morph from 1150 down to 0
+                    const curveBottom = 800;
+                    const archControl = 1150 - (ease * 1150);
+                    const pathD = `M0 0 L1000 0 L1000 ${curveBottom} Q500 ${archControl} 0 ${curveBottom} Z`;
+                    svgPath.setAttribute('d', pathD);
+
+                    if (progress < 1) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        loader.style.display = 'none';
+                        document.body.style.overflow = '';
+                    }
+                }
+
+                requestAnimationFrame(animate);
+            }
         });
 
         // Scroll Reveal
@@ -1390,6 +1466,107 @@
 
             document.querySelectorAll('.reveal-up').forEach(el => observer.observe(el));
         });
+    </script>
+
+    <!-- Minimalist Custom Cursor Canvas & Ring -->
+    <canvas id="cursor-drawing-canvas" class="fixed inset-0 pointer-events-none z-50 hidden md:block"></canvas>
+
+    <script>
+        // Minimalist Professional Drawing Cursor & Spring Ring
+        (() => {
+            const canvas = document.getElementById('cursor-drawing-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            
+            let points = [];
+            let mouse = { x: -100, y: -100 };
+            let ring = { x: -100, y: -100, radius: 14, targetRadius: 14 };
+            let isHovering = false;
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            window.addEventListener('mousemove', (e) => {
+                mouse.x = e.clientX;
+                mouse.y = e.clientY;
+                points.push({ x: e.clientX, y: e.clientY, time: Date.now() });
+
+                // Detect hover state over interactive elements
+                const target = e.target;
+                if (target && (target.closest('a') || target.closest('button') || target.closest('.group') || target.tagName === 'INPUT')) {
+                    isHovering = true;
+                    ring.targetRadius = 22;
+                } else {
+                    isHovering = false;
+                    ring.targetRadius = 14;
+                }
+            });
+
+            function render() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                const now = Date.now();
+                
+                // Keep trail ultra-short and clean (220ms max lifetime)
+                points = points.filter(p => now - p.time < 220);
+
+                // Smooth Spring Lerp for outer ring
+                ring.x += (mouse.x - ring.x) * 0.2;
+                ring.y += (mouse.y - ring.y) * 0.2;
+                ring.radius += (ring.targetRadius - ring.radius) * 0.15;
+
+                // 1. Render Delicate Hairline Drawing Trail
+                if (points.length > 1) {
+                    ctx.beginPath();
+                    ctx.moveTo(points[0].x, points[0].y);
+
+                    for (let i = 1; i < points.length - 1; i++) {
+                        const xc = (points[i].x + points[i + 1].x) / 2;
+                        const yc = (points[i].y + points[i + 1].y) / 2;
+                        ctx.quadraticCurveTo(points[i].x, points[i].y, xc, yc);
+                    }
+
+                    const grad = ctx.createLinearGradient(
+                        points[0].x, points[0].y,
+                        points[points.length - 1].x, points[points.length - 1].y
+                    );
+                    grad.addColorStop(0, 'rgba(212, 181, 192, 0)');
+                    grad.addColorStop(1, 'rgba(45, 90, 90, 0.35)');
+
+                    ctx.strokeStyle = grad;
+                    ctx.lineWidth = 1.2;
+                    ctx.lineCap = 'round';
+                    ctx.lineJoin = 'round';
+                    ctx.stroke();
+                }
+
+                // 2. Render Minimalist Magnetic Spring Ring
+                ctx.beginPath();
+                ctx.arc(ring.x, ring.y, ring.radius, 0, Math.PI * 2);
+                if (isHovering) {
+                    ctx.fillStyle = 'rgba(212, 181, 192, 0.2)';
+                    ctx.fill();
+                    ctx.strokeStyle = 'rgba(45, 90, 90, 0.6)';
+                    ctx.lineWidth = 1.5;
+                } else {
+                    ctx.strokeStyle = 'rgba(45, 90, 90, 0.25)';
+                    ctx.lineWidth = 1;
+                }
+                ctx.stroke();
+
+                // 3. Render Crisp Core Pointer Dot
+                ctx.beginPath();
+                ctx.arc(mouse.x, mouse.y, 2.5, 0, Math.PI * 2);
+                ctx.fillStyle = '#2d5a5a';
+                ctx.fill();
+
+                requestAnimationFrame(render);
+            }
+            render();
+        })();
     </script>
 </body>
 
