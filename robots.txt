@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# AI/LLM Content Signals
+llms: https://hellomuavviz.netlify.app/llms.txt
+llms-full: https://hellomuavviz.netlify.app/llms-full.txt
+
 Sitemap: https://hellomuavviz.netlify.app/sitemap.xml

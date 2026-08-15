@@ -1,0 +1,68 @@
+# Netlify Configuration File
+
+# --- BUILD CONFIGURATION ---
+[build]
+  command = "npm run build"
+  publish = "."
+
+# --- EDGE FUNCTIONS FOR AGENT DISCOVERABILITY ---
+[[edge_functions]]
+  path = "/"
+  function = "content-negotiation"
+
+[[edge_functions]]
+  path = "/index.html"
+  function = "content-negotiation"
+
+# --- HTTP CUSTOM HEADERS ---
+# Global Headers (Security, CSP, and AI Discovery Link Headers)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "no-referrer-when-downgrade"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    Permissions-Policy = "interest-cohort=()"
+    # HTTP Link Headers for AI Discoverability (RFC 8288)
+    Link = "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Summary\", </llms-full.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Full Biography\", </site.webmanifest>; rel=\"manifest\"; type=\"application/manifest+json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+    # Content-Security-Policy
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https://hellomuavviz.netlify.app; connect-src 'self' https://www.google-analytics.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none';"
+
+# Optimal Cache Caching Rules for Static Content
+[[headers]]
+  for = "/*.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/dist/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Cache Control for HTML & Manifest files (Force revalidation on update)
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/llms-full.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/site.webmanifest"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

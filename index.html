@@ -36,7 +36,7 @@
     <meta property="og:description" content="Md Muavviz Full Stack Developer Portfolio. React.js, Next.js, Flutter, Python, FastAPI, Mobile Apps and Web Development Projects." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://hellomuavviz.netlify.app/" />
-    <meta property="og:image" content="https://hellomuavviz.netlify.app/Muavviz-Formal-suit.png" />
+    <meta property="og:image" content="https://hellomuavviz.netlify.app/Muavviz-Formal-suit.webp" />
     <meta property="og:image:alt" content="Md Muavviz - Full-Stack Software Engineer" />
     <meta property="og:site_name" content="Md Muavviz Portfolio" />
     <meta property="og:locale" content="en_US" />
@@ -45,74 +45,33 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Md Muavviz | Full Stack Developer Portfolio" />
     <meta name="twitter:description" content="Md Muavviz Full Stack Developer Portfolio. React.js, Next.js, Flutter, Python, FastAPI, Mobile Apps and Web Development Projects." />
-    <meta name="twitter:image" content="https://hellomuavviz.netlify.app/Muavviz-Formal-suit.png" />
+    <meta name="twitter:image" content="https://hellomuavviz.netlify.app/Muavviz-Formal-suit.webp" />
     <meta name="twitter:image:alt" content="Md Muavviz - Full-Stack Software Engineer" />
 
     <!-- Apple Web App Metadata -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Muavviz" />
-    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.webp" />
 
     <!-- Microsoft Metadata -->
     <meta name="msapplication-TileColor" content="#050505" />
-    <meta name="msapplication-TileImage" content="favicon.png" />
+    <meta name="msapplication-TileImage" content="favicon.webp" />
 
     <!-- Web App & Favicon Links -->
     <link rel="manifest" href="site.webmanifest" />
-    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="icon" href="favicon.webp" type="image/webp" />
 
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Compiled Production Stylesheet (Tailwind CLI v4) -->
+    <link rel="stylesheet" href="dist/output.css" />
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap"
         rel="stylesheet">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'cream': '#F3F1EB',
-                        'charcoal': '#1a1a1a',
-                        'soft-black': '#111111',
-                        'accent-green': '#2DCD7A',
-                        'paper-warm': '#EFECE6',
-                    },
-                    fontFamily: {
-                        serif: ['Fraunces', 'serif'],
-                        sans: ['Manrope', 'sans-serif'],
-                    },
-                    animation: {
-                        'float-1': 'float 8s ease-in-out infinite',
-                        'float-2': 'float 10s ease-in-out 1s infinite',
-                        'float-3': 'float 12s ease-in-out 2s infinite',
-                        'float-4': 'float 9s ease-in-out 1.5s infinite',
-                        'bounce-heavy': 'bounce-heavy 1.2s infinite ease-in-out',
-                        'progress': 'progress 2s ease-in-out forwards',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
-                            '50%': { transform: 'translateY(-20px) rotate(2deg)' },
-                        },
-                        'bounce-heavy': {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-25px)' },
-                        },
-                        'progress': {
-                            '0%': { width: '0%' },
-                            '100%': { width: '100%' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
 
     <style>
         body {
@@ -286,10 +245,10 @@
 
         /* ——— WORK: STICKY CARDS ——— */
         .sticky-card {
-            position: sticky;
+            position: relative;
             margin-bottom: 4rem;
             transform-origin: center top;
-            transition: transform 0.5s ease, box-shadow 0.5s ease;
+            transition: transform 0.5s ease, box-shadow 0.5s ease, z-index 0s;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
             cursor: pointer;
         }
@@ -297,61 +256,52 @@
         .sticky-card:hover {
             transform: translateY(-10px);
             box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.2);
+            z-index: 60 !important;
         }
 
-        /* Mobile Stacking Offsets */
+        /* Stacking Order */
         .card-1 {
             z-index: 10;
-            top: 80px;
         }
 
         .card-2 {
             z-index: 20;
-            top: 95px;
         }
 
         .card-3 {
             z-index: 30;
-            top: 110px;
         }
 
         .card-4 {
             z-index: 40;
-            top: 125px;
         }
 
         .card-5 {
             z-index: 50;
-            top: 140px;
         }
 
         @media (min-width: 768px) {
             .sticky-card {
-                top: 100px;
+                position: sticky;
             }
 
             .card-1 {
-                z-index: 10;
                 top: 100px;
             }
 
             .card-2 {
-                z-index: 20;
                 top: 120px;
             }
 
             .card-3 {
-                z-index: 30;
                 top: 140px;
             }
 
             .card-4 {
-                z-index: 40;
                 top: 160px;
             }
 
             .card-5 {
-                z-index: 50;
                 top: 180px;
             }
         }
@@ -448,7 +398,7 @@
         {
           "@type": "ImageObject",
           "@id": "https://hellomuavviz.netlify.app/#personImage",
-          "url": "https://hellomuavviz.netlify.app/Muavviz-Formal-suit.png",
+          "url": "https://hellomuavviz.netlify.app/Muavviz-Formal-suit.webp",
           "caption": "Md Muavviz - Full-Stack Software Engineer Headshot",
           "width": "600",
           "height": "800"
@@ -597,7 +547,7 @@
         {
           "@type": "ImageObject",
           "@id": "https://hellomuavviz.netlify.app/#wqtcImage",
-          "url": "https://hellomuavviz.netlify.app/wqtc.png",
+          "url": "https://hellomuavviz.netlify.app/wqtc.webp",
           "caption": "Word for Word Quran WQTC App Screenshot",
           "width": "800",
           "height": "600"
@@ -605,7 +555,7 @@
         {
           "@type": "ImageObject",
           "@id": "https://hellomuavviz.netlify.app/#delontiImage",
-          "url": "https://hellomuavviz.netlify.app/delonti.png",
+          "url": "https://hellomuavviz.netlify.app/delonti.webp",
           "caption": "Delonti Dashboard Screenshot",
           "width": "800",
           "height": "600"
@@ -613,7 +563,7 @@
         {
           "@type": "ImageObject",
           "@id": "https://hellomuavviz.netlify.app/#pallaviImage",
-          "url": "https://hellomuavviz.netlify.app/pallavi-photography.png",
+          "url": "https://hellomuavviz.netlify.app/pallavi-photography.webp",
           "caption": "Pallavi Photography Portal Screenshot",
           "width": "800",
           "height": "600"
@@ -621,7 +571,7 @@
         {
           "@type": "ImageObject",
           "@id": "https://hellomuavviz.netlify.app/#delqImage",
-          "url": "https://hellomuavviz.netlify.app/Delq.png",
+          "url": "https://hellomuavviz.netlify.app/Delq.webp",
           "caption": "Delq Solutions Landing Page Screenshot",
           "width": "800",
           "height": "600"
@@ -758,7 +708,7 @@
         <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
             <div
                 class="inline-block mb-6 px-4 py-1 rounded-full border border-gray-300 bg-white/50 backdrop-blur-sm reveal-up">
-                <span class="text-xs font-bold tracking-widest uppercase text-gray-500">Available for Full-Time &
+                <span class="text-xs font-bold tracking-widest uppercase text-gray-700">Available for Full-Time &
                     Freelance</span>
                 <span class="inline-block w-2 h-2 bg-accent-green rounded-full ml-2 animate-pulse"></span>
             </div>
@@ -802,8 +752,11 @@
                 <div class="lg:col-span-5 reveal-up group relative">
                     <div
                         class="h-[400px] md:h-[550px] w-full bg-gray-100 rounded-tr-[3rem] rounded-bl-[3rem] rounded-tl-xl rounded-br-xl md:rounded-tr-[6rem] md:rounded-bl-[6rem] md:rounded-tl-2xl md:rounded-br-2xl overflow-hidden relative shadow-2xl transition-all duration-700 md:-rotate-2 group-hover:rotate-0 group-hover:shadow-[0_20px_50px_rgba(45,205,122,0.2)]">
-                        <img src="Muavviz-Formal-suit.png" alt="Photograph of Md Muavviz, a Full-Stack Software Engineer and SRM IST MCA Graduate specializing in web and mobile app development." title="Md Muavviz - Full-Stack Software Engineer" width="600" height="800" loading="lazy" decoding="async"
-                            class="w-full h-full object-cover transition-all duration-700 scale-105 group-hover:scale-100">
+                        <picture class="block w-full h-full">
+                            <source srcset="Muavviz-Formal-suit.webp" type="image/webp">
+                            <img src="Muavviz-Formal-suit.webp" alt="Photograph of Md Muavviz, a Full-Stack Software Engineer and SRM IST MCA Graduate specializing in web and mobile app development." title="Md Muavviz - Full-Stack Software Engineer" width="600" height="800" fetchpriority="high" decoding="async"
+                                class="w-full h-full object-cover transition-all duration-700 scale-105 group-hover:scale-100">
+                        </picture>
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-soft-black/20 to-transparent mix-blend-multiply">
                         </div>
@@ -1037,7 +990,10 @@
                     </div>
                     <a href="https://play.google.com/store/apps/details?id=com.delqsolutions.wqtc_app&pcampaignid=web_share" target="_blank" rel="noopener noreferrer"
                         class="w-full md:w-1/2 bg-white rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden shadow-sm border border-sky-100 flex items-center justify-center group/img">
-                        <img src="wqtc.png" alt="Word for Word Quran (WQTC) mobile application preview highlighting Quran translation and learning features." title="Word for Word Quran (WQTC) Mobile Application Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        <picture class="block w-full h-full">
+                            <source srcset="wqtc.webp" type="image/webp">
+                            <img src="wqtc.webp" alt="Word for Word Quran (WQTC) mobile application preview highlighting Quran translation and learning features." title="Word for Word Quran (WQTC) Mobile Application Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        </picture>
                     </a>
                 </article>
 
@@ -1077,7 +1033,10 @@
                     </div>
                     <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
                         class="w-full md:w-1/2 bg-slate-950/40 rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden flex items-center justify-center border border-[#1E293B] group/img">
-                        <img src="delonti.png" alt="Delonti RFID asset tracking and AI data analytics dashboard displaying real-time statistics and metrics." title="Delonti RFID and AI Analytics Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        <picture class="block w-full h-full">
+                            <source srcset="delonti.webp" type="image/webp">
+                            <img src="delonti.webp" alt="Delonti RFID asset tracking and AI data analytics dashboard displaying real-time statistics and metrics." title="Delonti RFID and AI Analytics Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        </picture>
                     </a>
                 </article>
 
@@ -1116,7 +1075,10 @@
                     </div>
                     <a href="https://pallaviphotography.com/" target="_blank" rel="noopener noreferrer"
                         class="w-full md:w-1/2 bg-purple-950/20 rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden flex items-center justify-center border border-[#3D1E4E] group/img">
-                        <img src="pallavi-photography.png" alt="Pallavi Photography client portfolio and booking management system showcasing user interface design." title="Pallavi Photography Booking Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        <picture class="block w-full h-full">
+                            <source srcset="pallavi-photography.webp" type="image/webp">
+                            <img src="pallavi-photography.webp" alt="Pallavi Photography client portfolio and booking management system showcasing user interface design." title="Pallavi Photography Booking Platform Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        </picture>
                     </a>
                 </article>
 
@@ -1142,7 +1104,10 @@
                     </div>
                     <a href="https://delqsolutions.com/" target="_blank" rel="noopener noreferrer"
                         class="w-full md:w-1/2 bg-black/20 rounded-[2rem] h-64 md:h-auto min-h-0 md:min-h-[300px] relative overflow-hidden flex items-center justify-center group/img">
-                        <img src="Delq.png" alt="Delq Solutions corporate landing page dashboard featuring dark mode aesthetics and high-performance layout design." title="Delq Solutions Corporate Website Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        <picture class="block w-full h-full">
+                            <source srcset="Delq.webp" type="image/webp">
+                            <img src="Delq.webp" alt="Delq Solutions corporate landing page dashboard featuring dark mode aesthetics and high-performance layout design." title="Delq Solutions Corporate Website Screenshot" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700">
+                        </picture>
                     </a>
                 </article>
 
@@ -1229,7 +1194,7 @@
                 <div class="reveal-up">
                     <h2 class="text-5xl md:text-8xl font-serif font-bold mb-6 leading-tight">
                         Let's build <br>
-                        <span class="text-gray-600">something great.</span>
+                        <span class="text-gray-400">something great.</span>
                     </h2>
                     <a href="mailto:muhammedmuavviz@gmail.com" aria-label="Email Muhammed Muavviz"
                         class="footer-link inline-block text-xl md:text-3xl font-medium border-b border-gray-700 pb-2 hover:border-accent-green transition-colors break-all">
@@ -1250,7 +1215,7 @@
             </div>
 
             <div
-                class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 border-t border-gray-800 pt-16 text-sm text-gray-500 reveal-up delay-200">
+                class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 border-t border-gray-800 pt-16 text-sm text-gray-400 reveal-up delay-200">
                 <div class="col-span-1 md:col-span-2">
                     <p class="mb-4">Md Muavviz — Software Engineer</p>
                     <p>&copy; <span id="year"></span> All Rights Reserved.</p>
@@ -1279,7 +1244,7 @@
             </div>
 
             <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Scroll to top of page"
-                class="absolute right-0 bottom-8 md:bottom-16 w-12 h-12 flex items-center justify-center text-gray-500 hover:text-white transition-colors">
+                class="absolute right-0 bottom-8 md:bottom-16 w-12 h-12 flex items-center justify-center text-gray-400 hover:text-white transition-colors">
                 <i class="fas fa-arrow-up"></i>
             </button>
         </div>
