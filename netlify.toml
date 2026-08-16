@@ -25,10 +25,51 @@
     Referrer-Policy = "no-referrer-when-downgrade"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
     Permissions-Policy = "interest-cohort=()"
-    # HTTP Link Headers for AI Discoverability (RFC 8288)
-    Link = "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Summary\", </llms-full.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Full Biography\", </site.webmanifest>; rel=\"manifest\"; type=\"application/manifest+json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+    # HTTP Link Headers for AI Discoverability (RFC 8288 & Agent Standards)
+    Link = "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Summary\", </llms-full.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Full Biography\", </auth.md>; rel=\"author\"; type=\"text/markdown\"; title=\"Agent Auth\", </.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\", </site.webmanifest>; rel=\"manifest\"; type=\"application/manifest+json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
     # Content-Security-Policy
     Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https://hellomuavviz.netlify.app; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://formsubmit.co https://ipapi.co https://api.ipify.org; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none';"
+
+# --- CONTENT TYPE RULES FOR AGENT DISCOVERY ENDPOINTS ---
+[[headers]]
+  for = "/.well-known/api-catalog"
+  [headers.values]
+    Content-Type = "application/linkset+json; charset=utf-8"
+
+[[headers]]
+  for = "/.well-known/oauth-protected-resource"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+
+[[headers]]
+  for = "/.well-known/openid-configuration"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+
+[[headers]]
+  for = "/.well-known/oauth-authorization-server"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+
+[[headers]]
+  for = "/.well-known/openapi.json"
+  [headers.values]
+    Content-Type = "application/openapi+json; charset=utf-8"
+
+[[headers]]
+  for = "/.well-known/mcp/server-card.json"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+
+[[headers]]
+  for = "/.well-known/agent-skills/index.json"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+
+[[headers]]
+  for = "/auth.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
 
 # Optimal Cache Caching Rules for Static Content
 [[headers]]

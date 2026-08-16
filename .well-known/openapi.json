@@ -1,0 +1,56 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Md Muavviz Portfolio API & Agent Tools",
+    "version": "1.0.0",
+    "description": "API endpoints and interactive tools for Md Muavviz's software engineering portfolio."
+  },
+  "servers": [
+    {
+      "url": "https://hellomuavviz.netlify.app",
+      "description": "Production Server"
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "Retrieve Portfolio Homepage / Markdown for Agents",
+        "operationId": "getPortfolio",
+        "responses": {
+          "200": {
+            "description": "HTML or Markdown representation of portfolio",
+            "content": {
+              "text/html": {},
+              "text/markdown": {}
+            }
+          }
+        }
+      }
+    },
+    "/wave": {
+      "post": {
+        "summary": "Send a Digital Wave or Note to Md Muavviz",
+        "operationId": "sendDigitalWave",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "message": { "type": "string" },
+                  "contact": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Wave logged successfully"
+          }
+        }
+      }
+    }
+  }
+}

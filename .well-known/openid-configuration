@@ -1,0 +1,13 @@
+{
+  "issuer": "https://hellomuavviz.netlify.app",
+  "authorization_endpoint": "https://hellomuavviz.netlify.app/auth/authorize",
+  "token_endpoint": "https://hellomuavviz.netlify.app/auth/token",
+  "userinfo_endpoint": "https://hellomuavviz.netlify.app/auth/userinfo",
+  "jwks_uri": "https://hellomuavviz.netlify.app/.well-known/jwks.json",
+  "registration_endpoint": "https://hellomuavviz.netlify.app/auth/register",
+  "scopes_supported": ["openid", "profile", "email", "wave", "read"],
+  "response_types_supported": ["code", "id_token", "token"],
+  "grant_types_supported": ["authorization_code", "client_credentials", "implicit"],
+  "subject_types_supported": ["public"],
+  "id_token_signing_alg_values_supported": ["RS256"]
+}

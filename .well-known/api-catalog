@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://hellomuavviz.netlify.app/",
+      "service-desc": [
+        {
+          "href": "https://hellomuavviz.netlify.app/.well-known/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://hellomuavviz.netlify.app/llms-full.txt",
+          "type": "text/plain"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://hellomuavviz.netlify.app/",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

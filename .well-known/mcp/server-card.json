@@ -1,0 +1,23 @@
+{
+  "serverInfo": {
+    "name": "Md Muavviz Portfolio MCP Server",
+    "version": "1.0.0",
+    "description": "Model Context Protocol (MCP) server exposing tools and resources for Md Muavviz's software engineering portfolio."
+  },
+  "transport": {
+    "type": "http",
+    "endpoint": "https://hellomuavviz.netlify.app/api/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": true
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": true
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  }
+}

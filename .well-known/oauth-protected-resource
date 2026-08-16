@@ -1,0 +1,15 @@
+{
+  "resource": "https://hellomuavviz.netlify.app",
+  "authorization_servers": [
+    "https://hellomuavviz.netlify.app"
+  ],
+  "scopes_supported": [
+    "read",
+    "wave",
+    "agent_access"
+  ],
+  "bearer_methods_supported": [
+    "header"
+  ],
+  "resource_documentation": "https://hellomuavviz.netlify.app/auth.md"
+}

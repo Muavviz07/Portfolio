@@ -1,7 +1,10 @@
 User-agent: *
 Allow: /
 
-# AI/LLM Content Signals
+# Content Signals for AI (RFC/AIPREF)
+Content-Signal: ai-train=no, search=yes, ai-input=yes
+
+# AI/LLM References
 llms: https://hellomuavviz.netlify.app/llms.txt
 llms-full: https://hellomuavviz.netlify.app/llms-full.txt
 

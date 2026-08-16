@@ -1,0 +1,18 @@
+{
+  "issuer": "https://hellomuavviz.netlify.app",
+  "authorization_endpoint": "https://hellomuavviz.netlify.app/auth/authorize",
+  "token_endpoint": "https://hellomuavviz.netlify.app/auth/token",
+  "jwks_uri": "https://hellomuavviz.netlify.app/.well-known/jwks.json",
+  "registration_endpoint": "https://hellomuavviz.netlify.app/auth/register",
+  "scopes_supported": ["read", "wave", "agent_access"],
+  "response_types_supported": ["code", "token"],
+  "grant_types_supported": ["authorization_code", "client_credentials"],
+  "code_challenge_methods_supported": ["S256"],
+  "agent_auth": {
+    "register_uri": "https://hellomuavviz.netlify.app/auth.md",
+    "identity_types": ["agent", "user", "service"],
+    "credential_types": ["bearer_token", "api_key", "oauth2_token"],
+    "claim_uri": "https://hellomuavviz.netlify.app/auth/claim",
+    "revocation_uri": "https://hellomuavviz.netlify.app/auth/revoke"
+  }
+}

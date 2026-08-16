@@ -1779,6 +1779,49 @@
             render();
         })();
 
+        // WebMCP API - Expose Browser Tools to AI Agents (https://webmachinelearning.github.io/webmcp/)
+        (() => {
+            if (typeof navigator !== 'undefined' && ('modelContext' in navigator) && navigator.modelContext && navigator.modelContext.provideContext) {
+                try {
+                    navigator.modelContext.provideContext({
+                        tools: [
+                            {
+                                name: "send_digital_wave",
+                                description: "Send a digital wave, high-five, or message note to Md Muavviz.",
+                                inputSchema: {
+                                    type: "object",
+                                    properties: {
+                                        name: { type: "string", description: "Name of the sender or AI agent" },
+                                        message: { type: "string", description: "Note or feedback for Muavviz" },
+                                        contact: { type: "string", description: "Email address or contact handle" }
+                                    }
+                                },
+                                execute: async (args) => {
+                                    if (typeof openWaveModal === 'function') openWaveModal();
+                                    return { success: true, message: "Digital wave triggered for Muavviz!" };
+                                }
+                            },
+                            {
+                                name: "get_portfolio_info",
+                                description: "Retrieve summary information about Md Muavviz's software engineering background and projects.",
+                                inputSchema: { type: "object", properties: {} },
+                                execute: async () => {
+                                    return {
+                                        name: "Md Muavviz",
+                                        role: "Full-Stack Software Engineer",
+                                        email: "muhammedmuavviz@gmail.com",
+                                        github: "https://github.com/muavviz07",
+                                        linkedin: "https://linkedin.com/in/md-muavviz",
+                                        llms_full_url: "https://hellomuavviz.netlify.app/llms-full.txt"
+                                    };
+                                }
+                            }
+                        ]
+                    });
+                } catch (e) {}
+            }
+        })();
+
         // Live Visitor Counter & Wave Handlers
         (() => {
             const baseVisits = 10;
