@@ -28,7 +28,7 @@
     # HTTP Link Headers for AI Discoverability (RFC 8288)
     Link = "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Summary\", </llms-full.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"LLM Full Biography\", </site.webmanifest>; rel=\"manifest\"; type=\"application/manifest+json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
     # Content-Security-Policy
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https://hellomuavviz.netlify.app; connect-src 'self' https://www.google-analytics.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none';"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https://hellomuavviz.netlify.app; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://formsubmit.co https://ipapi.co https://api.ipify.org; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none';"
 
 # Optimal Cache Caching Rules for Static Content
 [[headers]]
