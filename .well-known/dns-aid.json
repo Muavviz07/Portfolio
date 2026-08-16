@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "dnssec": true,
+  "endpoints": [
+    {
+      "name": "_a2a._agents.hellomuavviz.netlify.app",
+      "type": "HTTPS",
+      "alpn": ["h2", "h3"],
+      "target": "hellomuavviz.netlify.app"
+    },
+    {
+      "name": "_index._agents.hellomuavviz.netlify.app",
+      "type": "HTTPS",
+      "alpn": ["h2", "h3"],
+      "target": "hellomuavviz.netlify.app"
+    }
+  ]
+}

@@ -1,3 +1,21 @@
+---
+register_uri: https://hellomuavviz.netlify.app/auth.md
+supported_identity_types:
+  - agent
+  - user
+  - service
+supported_credential_types:
+  - bearer_token
+  - api_key
+  - oauth2_token
+claim_url: https://hellomuavviz.netlify.app/auth.md
+revocation_url: https://hellomuavviz.netlify.app/auth.md
+authorization_servers:
+  - https://hellomuavviz.netlify.app
+protected_resources:
+  - https://hellomuavviz.netlify.app
+---
+
 # Agent Authentication & Registration Guide (Auth.md)
 
 Welcome AI Agent! This site provides automated registration, capabilities discovery, and authentication metadata.
