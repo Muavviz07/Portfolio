@@ -2,7 +2,7 @@
   "name": "Md Muavviz | Full-Stack Software Engineer Portfolio",
   "short_name": "Muavviz",
   "description": "Full-Stack Software Engineer Portfolio. React.js, Next.js, Flutter, Python, FastAPI, Mobile Apps and Web Development.",
-  "start_url": "https://hellomuavviz.netlify.app/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#050505",
   "theme_color": "#050505",

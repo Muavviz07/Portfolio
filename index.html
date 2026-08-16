@@ -48,7 +48,8 @@
     <meta name="twitter:image" content="https://hellomuavviz.netlify.app/Muavviz-Formal-suit.webp" />
     <meta name="twitter:image:alt" content="Md Muavviz - Full-Stack Software Engineer" />
 
-    <!-- Apple Web App Metadata -->
+    <!-- Apple & Modern Mobile Web App Metadata -->
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Muavviz" />
@@ -177,6 +178,15 @@
 
         .delay-300 {
             transition-delay: 300ms;
+        }
+
+        /* Rotating Badge Cursor Animation */
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: spinSlow 8s linear infinite;
         }
 
         /* ——— TOOLKIT: MOSAIC GRID ——— */
@@ -624,6 +634,29 @@
 </head>
 
 <body class="font-sans antialiased text-charcoal selection:bg-accent-green selection:text-white">
+
+    <!-- ROTATING PROJECT BADGE CURSOR (Matching Reference Image) -->
+    <div id="badge-cursor" style="position: fixed; top: 0; left: 0; pointer-events: none; z-index: 99999; opacity: 0; transform: translate3d(-100px, -100px, 0) scale(0.4); transition: opacity 0.25s ease, transform 0.2s ease;" class="w-32 h-32 -ml-16 -mt-16 rounded-full flex items-center justify-center">
+        <!-- Semi-transparent Dark/Sage Inner Disc -->
+        <div class="absolute inset-0 rounded-full bg-[#1d3a3a]/90 backdrop-blur-md border-2 border-[#d4b5c0] shadow-2xl"></div>
+        
+        <!-- Automatic Rotating Circular SVG Text -->
+        <svg class="w-full h-full animate-spin-slow relative z-10 p-1.5 overflow-visible" viewBox="0 0 100 100">
+            <defs>
+                <path id="badgeTextPath" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" fill="none"></path>
+            </defs>
+            <text font-size="8.5" font-weight="900" fill="#ffffff" letter-spacing="2.2">
+                <textPath href="#badgeTextPath" xlink:href="#badgeTextPath" startOffset="0%">
+                    • VIEW DETAILS • VIEW DETAILS
+                </textPath>
+            </text>
+        </svg>
+        
+        <!-- Center Eye Icon -->
+        <div class="absolute z-20 text-white text-xl flex items-center justify-center">
+            <i class="fas fa-eye"></i>
+        </div>
+    </div>
 
     <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:bg-white focus:text-soft-black focus:px-4 focus:py-2 focus:rounded-md focus:shadow-md focus:border focus:border-gray-200">Skip to content</a>
 
@@ -1384,6 +1417,54 @@
 
     </main>
 
+    <!-- HUMOROUS DIGITAL WAVE MODAL -->
+    <div id="wave-modal" class="fixed inset-0 z-[300] bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl p-8 max-w-md w-full border border-[#2d5a5a]/20 shadow-2xl relative text-[#3a4a4a]">
+            <button onclick="closeWaveModal()" class="absolute top-6 right-6 w-9 h-9 rounded-full bg-[#F5F8F7] text-[#2d5a5a] flex items-center justify-center hover:bg-[#2d5a5a] hover:text-white transition-colors cursor-pointer">
+                <i class="fas fa-times text-sm"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-6">
+                <span class="text-4xl">👋</span>
+                <div>
+                    <h4 class="text-2xl font-display font-extrabold text-[#2d5a5a]">Send a Wave to Muavviz</h4>
+                    <p class="text-xs text-[#8a9a9a] font-medium">100% Optional micro-form. Fill whatever you like!</p>
+                </div>
+            </div>
+
+            <form id="wave-form" onsubmit="submitWaveForm(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-[#2d5a5a] uppercase tracking-wider mb-1.5">Who are you? (Optional)</label>
+                    <input type="text" id="wave-name" placeholder="e.g. Your Name, Role, or Company" 
+                        class="w-full px-4 py-3 rounded-xl bg-[#F5F8F7] border border-[#2d5a5a]/20 text-sm focus:outline-none focus:border-[#2d5a5a] font-medium">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-[#2d5a5a] uppercase tracking-wider mb-1.5">Your Message / Feedback (Optional)</label>
+                    <textarea id="wave-message" rows="3" placeholder="e.g. Share thoughts, feedback, or a quick hello..." 
+                        class="w-full px-4 py-3 rounded-xl bg-[#F5F8F7] border border-[#2d5a5a]/20 text-sm focus:outline-none focus:border-[#2d5a5a] font-medium resize-none"></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-[#2d5a5a] uppercase tracking-wider mb-1.5">Email / Handle (Optional)</label>
+                    <input type="text" id="wave-contact" placeholder="e.g. Where to reach you (if you'd like a reply)" 
+                        class="w-full px-4 py-3 rounded-xl bg-[#F5F8F7] border border-[#2d5a5a]/20 text-sm focus:outline-none focus:border-[#2d5a5a] font-medium">
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-[#2d5a5a] text-white font-extrabold text-sm hover:bg-[#1d3a3a] transition-all shadow-md cursor-pointer flex items-center justify-center gap-2">
+                    <span>Send Wave to Muavviz</span>
+                </button>
+            </form>
+
+            <div id="wave-success" class="hidden text-center py-6">
+                <span class="text-5xl block mb-3">🎉</span>
+                <h5 class="text-2xl font-display font-extrabold text-[#2d5a5a] mb-2">Wave Received!</h5>
+                <p class="text-sm text-[#8a9a9a] font-medium mb-6">Muavviz has been notified that a cool human just stopped by!</p>
+                <button onclick="closeWaveModal()" class="px-6 py-2.5 rounded-full bg-[#2d5a5a] text-white font-bold text-xs cursor-pointer">Back to Portfolio</button>
+            </div>
+        </div>
+    </div>
+
     <footer class="bg-[#F5F8F7] text-[#3a4a4a] py-20 md:py-32 px-6 relative z-0 overflow-hidden border-t border-[#d4b5c0]/30" id="contact">
         <div class="max-w-6xl mx-auto relative z-10">
             <div class="flex flex-col md:flex-row justify-between items-start mb-16 md:mb-24">
@@ -1393,9 +1474,25 @@
                         <span class="text-[#8a9a9a]">something great.</span>
                     </h2>
                     <a href="mailto:muhammedmuavviz@gmail.com" aria-label="Email Muhammed Muavviz"
-                        class="footer-link inline-block text-xl md:text-3xl font-medium border-b border-[#d4b5c0] pb-2 hover:border-[#2d5a5a] transition-colors break-all">
+                        class="footer-link inline-block text-xl md:text-3xl font-medium border-b border-[#d4b5c0] pb-2 hover:border-[#2d5a5a] transition-colors break-all mb-8">
                         <span class="footer-text-hover">muhammedmuavviz@gmail.com</span>
                     </a>
+
+                    <!-- INTEGRATED FOOTER VISITOR COUNTER & WAVE ACTION -->
+                    <div class="flex flex-wrap items-center gap-3.5">
+                        <div class="inline-flex items-center gap-2.5 bg-[#2d5a5a]/10 border border-[#2d5a5a]/20 px-4 py-2 rounded-full text-xs font-mono text-[#2d5a5a]">
+                            <span class="relative flex h-2.5 w-2.5">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                            </span>
+                            <span class="font-extrabold text-sm text-[#2d5a5a]" id="visitor-count-display">10</span>
+                            <span class="text-[#8a9a9a] font-sans font-medium">Visitors Logged</span>
+                        </div>
+
+                        <button id="wave-btn" onclick="openWaveModal(event)" class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-[#2d5a5a] text-white text-xs font-extrabold hover:bg-[#1d3a3a] transition-all shadow-sm hover:scale-105 group cursor-pointer relative overflow-hidden">
+                            <span>👋 Wave at Muavviz (+1)</span>
+                        </button>
+                    </div>
                 </div>
 
                 <div class="mt-12 md:mt-0 flex gap-4 reveal-up delay-100">
@@ -1561,9 +1658,10 @@
     <canvas id="cursor-drawing-canvas" class="fixed inset-0 pointer-events-none z-50 hidden md:block"></canvas>
 
     <script>
-        // Minimalist Professional Drawing Cursor & Spring Ring
+        // Minimalist Professional Drawing Cursor & Rotating Badge Cursor
         (() => {
             const canvas = document.getElementById('cursor-drawing-canvas');
+            const badgeCursor = document.getElementById('badge-cursor');
             if (!canvas) return;
             const ctx = canvas.getContext('2d');
             
@@ -1571,6 +1669,7 @@
             let mouse = { x: -100, y: -100 };
             let ring = { x: -100, y: -100, radius: 14, targetRadius: 14 };
             let isHovering = false;
+            let isProjectHover = false;
 
             function resize() {
                 canvas.width = window.innerWidth;
@@ -1584,14 +1683,35 @@
                 mouse.y = e.clientY;
                 points.push({ x: e.clientX, y: e.clientY, time: Date.now() });
 
-                // Detect hover state over interactive elements
+                // Detect hover state over project images & cards vs general interactive elements
                 const target = e.target;
-                if (target && (target.closest('a') || target.closest('button') || target.closest('.group') || target.tagName === 'INPUT')) {
-                    isHovering = true;
-                    ring.targetRadius = 22;
-                } else {
+                isProjectHover = target && (
+                    target.closest('[class*="group/img"]') || 
+                    target.closest('.sticky-card') || 
+                    (target.tagName === 'IMG' && target.closest('#work')) ||
+                    target.closest('[data-project]')
+                );
+
+                if (isProjectHover) {
                     isHovering = false;
-                    ring.targetRadius = 14;
+                    ring.targetRadius = 0;
+                    if (badgeCursor) {
+                        badgeCursor.style.opacity = '1';
+                        badgeCursor.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0) scale(1)`;
+                    }
+                } else {
+                    if (badgeCursor) {
+                        badgeCursor.style.opacity = '0';
+                        badgeCursor.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0) scale(0.4)`;
+                    }
+
+                    if (target && (target.closest('a') || target.closest('button') || target.closest('.group') || target.tagName === 'INPUT')) {
+                        isHovering = true;
+                        ring.targetRadius = 22;
+                    } else {
+                        isHovering = false;
+                        ring.targetRadius = 14;
+                    }
                 }
             });
 
@@ -1608,7 +1728,7 @@
                 ring.radius += (ring.targetRadius - ring.radius) * 0.15;
 
                 // 1. Render Delicate Hairline Drawing Trail
-                if (points.length > 1) {
+                if (points.length > 1 && !isProjectHover) {
                     ctx.beginPath();
                     ctx.moveTo(points[0].x, points[0].y);
 
@@ -1633,29 +1753,234 @@
                 }
 
                 // 2. Render Minimalist Magnetic Spring Ring
-                ctx.beginPath();
-                ctx.arc(ring.x, ring.y, ring.radius, 0, Math.PI * 2);
-                if (isHovering) {
-                    ctx.fillStyle = 'rgba(212, 181, 192, 0.2)';
-                    ctx.fill();
-                    ctx.strokeStyle = 'rgba(45, 90, 90, 0.6)';
-                    ctx.lineWidth = 1.5;
-                } else {
-                    ctx.strokeStyle = 'rgba(45, 90, 90, 0.25)';
-                    ctx.lineWidth = 1;
-                }
-                ctx.stroke();
+                if (!isProjectHover && ring.radius > 2) {
+                    ctx.beginPath();
+                    ctx.arc(ring.x, ring.y, ring.radius, 0, Math.PI * 2);
+                    if (isHovering) {
+                        ctx.fillStyle = 'rgba(212, 181, 192, 0.2)';
+                        ctx.fill();
+                        ctx.strokeStyle = 'rgba(45, 90, 90, 0.6)';
+                        ctx.lineWidth = 1.5;
+                    } else {
+                        ctx.strokeStyle = 'rgba(45, 90, 90, 0.25)';
+                        ctx.lineWidth = 1;
+                    }
+                    ctx.stroke();
 
-                // 3. Render Crisp Core Pointer Dot
-                ctx.beginPath();
-                ctx.arc(mouse.x, mouse.y, 2.5, 0, Math.PI * 2);
-                ctx.fillStyle = '#2d5a5a';
-                ctx.fill();
+                    // Core Pointer Dot
+                    ctx.beginPath();
+                    ctx.arc(mouse.x, mouse.y, 2.5, 0, Math.PI * 2);
+                    ctx.fillStyle = '#2d5a5a';
+                    ctx.fill();
+                }
 
                 requestAnimationFrame(render);
             }
             render();
         })();
+
+        // Live Visitor Counter & Wave Handlers
+        (() => {
+            const baseVisits = 10;
+            let visits = parseInt(localStorage.getItem('muavviz_portfolio_visits') || '0');
+            if (!sessionStorage.getItem('muavviz_session_counted')) {
+                visits++;
+                localStorage.setItem('muavviz_portfolio_visits', visits);
+                sessionStorage.setItem('muavviz_session_counted', 'true');
+            }
+            const countEl = document.getElementById('visitor-count-display');
+            if (countEl) {
+                countEl.textContent = (baseVisits + visits).toLocaleString();
+            }
+        })();
+
+        // Visitor Telemetry & IP Geolocation Collector
+        async function getVisitorTelemetry() {
+            let geo = { ip: 'N/A', city: 'N/A', region: 'N/A', country: 'N/A', org: 'N/A' };
+            try {
+                const res = await fetch('https://ipapi.co/json/');
+                if (res.ok) {
+                    const data = await res.json();
+                    geo = {
+                        ip: data.ip || 'N/A',
+                        city: data.city || 'N/A',
+                        region: data.region || 'N/A',
+                        country: data.country_name || 'N/A',
+                        org: data.org || 'N/A'
+                    };
+                }
+            } catch (err) {}
+
+            return {
+                IP_Address: geo.ip,
+                Location: `${geo.city}, ${geo.region}, ${geo.country}`,
+                ISP_Network: geo.org,
+                Operating_System: navigator.platform || 'N/A',
+                Screen_Resolution: `${window.screen.width}x${window.screen.height}`,
+                Browser_Language: navigator.language || 'N/A',
+                Traffic_Referrer: document.referrer || 'Direct Visit / Bookmark'
+            };
+        }
+
+        function openWaveModal(e) {
+            const btn = document.getElementById('wave-btn');
+            const clickX = e ? e.clientX : window.innerWidth / 2;
+            const clickY = e ? e.clientY : window.innerHeight / 2;
+
+            // 1. Multi-layer Shockwave Ripple Burst
+            if (btn) {
+                const btnRect = btn.getBoundingClientRect();
+                for (let r = 0; r < 2; r++) {
+                    setTimeout(() => {
+                        const ripple = document.createElement('div');
+                        ripple.className = 'absolute rounded-full pointer-events-none border-2 border-[#1d3a3a]/40 bg-[#1d3a3a]/15 transition-all duration-800 ease-out';
+                        const size = Math.max(btnRect.width, btnRect.height) * 2;
+                        ripple.style.width = `${size}px`;
+                        ripple.style.height = `${size}px`;
+                        ripple.style.left = `${(e ? e.clientX - btnRect.left : btnRect.width / 2) - size / 2}px`;
+                        ripple.style.top = `${(e ? e.clientY - btnRect.top : btnRect.height / 2) - size / 2}px`;
+                        ripple.style.transform = 'scale(0.1)';
+                        ripple.style.opacity = '1';
+
+                        btn.appendChild(ripple);
+
+                        requestAnimationFrame(() => {
+                            ripple.style.transform = 'scale(1.5)';
+                            ripple.style.opacity = '0';
+                        });
+
+                        setTimeout(() => ripple.remove(), 800);
+                    }, r * 150);
+                }
+            }
+
+            // 2. Staggered Floating Wave Celebration Badges
+            const particles = ['👋 +1 Wave Logged', '🌊 High-Five Sent!', '✨ Thank You!', '🎉 Wave Received'];
+            particles.forEach((text, i) => {
+                setTimeout(() => {
+                    const badge = document.createElement('div');
+                    badge.className = 'fixed pointer-events-none z-[350] font-mono font-bold text-xs text-white bg-[#1d3a3a]/95 backdrop-blur-md px-4 py-2 rounded-full border border-[#d4b5c0]/40 shadow-2xl transition-all duration-900 ease-out flex items-center gap-2';
+                    badge.innerHTML = text;
+
+                    const offsetX = (i - 1.5) * 45 + (Math.random() * 20 - 10);
+                    badge.style.left = `${clickX + offsetX - 50}px`;
+                    badge.style.top = `${clickY - 15}px`;
+                    badge.style.opacity = '1';
+                    badge.style.transform = 'translateY(0px) scale(0.9)';
+
+                    document.body.appendChild(badge);
+
+                    requestAnimationFrame(() => {
+                        badge.style.transform = `translateY(-${60 + Math.random() * 30}px) scale(1.1)`;
+                        badge.style.opacity = '0';
+                    });
+
+                    setTimeout(() => badge.remove(), 900);
+                }, i * 120);
+            });
+
+            // 3. Counter Spring Pop Increment (Base: 10)
+            const baseVisits = 10;
+            let visits = parseInt(localStorage.getItem('muavviz_portfolio_visits') || '0') + 1;
+            localStorage.setItem('muavviz_portfolio_visits', visits);
+            const totalCount = baseVisits + visits;
+
+            const countEl = document.getElementById('visitor-count-display');
+            if (countEl) {
+                countEl.textContent = totalCount.toLocaleString();
+                countEl.classList.add('scale-125', 'text-white');
+                setTimeout(() => countEl.classList.remove('scale-125', 'text-white'), 400);
+            }
+
+            // 4. Send Instant Telemetry Email Notification to muhammedmuavviz@gmail.com
+            (async () => {
+                try {
+                    const telemetry = await getVisitorTelemetry();
+                    fetch("https://formsubmit.co/ajax/289314279bbd2ebcdb9dc0c9896e1d8b", {
+                        method: "POST",
+                        headers: { 
+                            "Content-Type": "application/json", 
+                            "Accept": "application/json" 
+                        },
+                        body: JSON.stringify({
+                            _subject: `👋 Digital Wave #${totalCount} Received!`,
+                            Total_Current_Count: totalCount,
+                            Event: "Wave Button Clicked (+1)",
+                            Timestamp: new Date().toLocaleString(),
+                            ...telemetry
+                        })
+                    }).catch(() => {});
+                } catch (err) {}
+            })();
+
+            // 5. Delayed Modal Opening (Wait 850ms so user clearly sees & enjoys the wave animation first!)
+            setTimeout(() => {
+                const modal = document.getElementById('wave-modal');
+                if (modal) {
+                    modal.classList.remove('hidden');
+                    modal.classList.add('flex');
+                }
+            }, 850);
+        }
+
+        function closeWaveModal() {
+            const modal = document.getElementById('wave-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                const success = document.getElementById('wave-success');
+                const form = document.getElementById('wave-form');
+                if (success && form) {
+                    success.classList.add('hidden');
+                    form.classList.remove('hidden');
+                    form.reset();
+                }
+            }
+        }
+
+        function submitWaveForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('wave-name')?.value || 'Anonymous Human';
+            const msg = document.getElementById('wave-message')?.value || 'Just waved high-five!';
+            const contact = document.getElementById('wave-contact')?.value || 'N/A';
+
+            const baseVisits = 10;
+            let visits = parseInt(localStorage.getItem('muavviz_portfolio_visits') || '0');
+            const totalCount = baseVisits + visits;
+
+            // Send Form Data Email Notification with Full Telemetry
+            (async () => {
+                try {
+                    const telemetry = await getVisitorTelemetry();
+                    fetch("https://formsubmit.co/ajax/289314279bbd2ebcdb9dc0c9896e1d8b", {
+                        method: "POST",
+                        headers: { 
+                            "Content-Type": "application/json", 
+                            "Accept": "application/json" 
+                        },
+                        body: JSON.stringify({
+                            _subject: `👋 Digital Wave Note from ${name} (Wave #${totalCount})!`,
+                            Total_Current_Count: totalCount,
+                            Waver_Name: name,
+                            Waver_Contact: contact,
+                            Waver_Message: msg,
+                            Submitted_At: new Date().toLocaleString(),
+                            ...telemetry
+                        })
+                    }).catch(() => {});
+                } catch (err) {}
+            })();
+
+            const mailSubject = encodeURIComponent(`👋 Digital High-Five from ${name} on Portfolio!`);
+            const mailBody = encodeURIComponent(`Name: ${name}\nContact: ${contact}\n\nMessage:\n${msg}`);
+
+            // Toggle UI feedback
+            document.getElementById('wave-form')?.classList.add('hidden');
+            document.getElementById('wave-success')?.classList.remove('hidden');
+
+            // Open mailto trigger fallback
+            window.open(`mailto:muhammedmuavviz@gmail.com?subject=${mailSubject}&body=${mailBody}`, '_blank');
+        }
     </script>
 </body>
 
